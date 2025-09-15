@@ -1,0 +1,97 @@
+{
+  "metadata": {
+    "dataset_id": "test_dataset",
+    "version": "20250915_124318",
+    "created_at": "2025-09-15T12:43:18.696530",
+    "description": "Test dataset for validation",
+    "total_records": 8,
+    "task_distribution": {
+      "sentiment": 5,
+      "qa_simple": 3
+    },
+    "approach_distribution": {
+      "baseline": 3,
+      "dspy": 5
+    },
+    "average_validation_score": 0.9200000000000002,
+    "total_cost_usd": 0.0015,
+    "total_tokens": 700,
+    "models_used": [
+      "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo"
+    ],
+    "checksum": null,
+    "parent_version": null,
+    "tags": [
+      "test",
+      "validation"
+    ]
+  },
+  "records": [
+    {
+      "task_type": "qa_simple",
+      "approach": "dspy",
+      "input_data": {
+        "context": "Context 0"
+      },
+      "output_data": {
+        "question": "Question 0",
+        "answer": "Answer 0"
+      },
+      "metrics": {
+        "validation_score": 0.95
+      },
+      "timestamp": "2025-09-15T12:43:18.697637",
+      "record_id": "1a590520-8c16-4606-838e-f43f85bdf5cd",
+      "model": null,
+      "validation_score": null,
+      "cost_usd": null,
+      "latency_ms": null,
+      "tokens_used": null,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_simple",
+      "approach": "dspy",
+      "input_data": {
+        "context": "Context 1"
+      },
+      "output_data": {
+        "question": "Question 1",
+        "answer": "Answer 1"
+      },
+      "metrics": {
+        "validation_score": 0.95
+      },
+      "timestamp": "2025-09-15T12:43:18.697647",
+      "record_id": "c86cb0e0-b771-40d0-9807-e6f17977135c",
+      "model": null,
+      "validation_score": null,
+      "cost_usd": null,
+      "latency_ms": null,
+      "tokens_used": null,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_simple",
+      "approach": "dspy",
+      "input_data": {
+        "context": "Context 2"
+      },
+      "output_data": {
+        "question": "Question 2",
+        "answer": "Answer 2"
+      },
+      "metrics": {
+        "validation_score": 0.95
+      },
+      "timestamp": "2025-09-15T12:43:18.697652",
+      "record_id": "b39a2606-5a2e-420f-9bcb-ca5ce2f3c414",
+      "model": null,
+      "validation_score": null,
+      "cost_usd": null,
+      "latency_ms": null,
+      "tokens_used": null,
+      "metadata": null
+    }
+  ]
+}

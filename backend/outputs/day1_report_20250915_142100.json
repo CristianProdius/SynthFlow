@@ -1,0 +1,43 @@
+{
+  "baseline": {
+    "sentiment": {
+      "task_type": "sentiment",
+      "method": "baseline",
+      "examples_generated": 2,
+      "average_validation_score": 0.94,
+      "total_cost": 0.0,
+      "total_tokens": 0,
+      "cost_per_example": 0.0,
+      "results": [
+        {
+          "example_id": 0,
+          "output": {
+            "text": "Example text 0: This product exceeded my expectations.",
+            "sentiment": "neutral",
+            "confidence": 0.0,
+            "reasoning": "Analysis failed: RetryError[<Future at 0x1113cee90 state=finished raised HTTPStatusError>]"
+          },
+          "validation_score": 0.94,
+          "cost": 0.0,
+          "tokens": 0
+        },
+        {
+          "example_id": 1,
+          "output": {
+            "text": "Example text 1: This product exceeded my expectations.",
+            "sentiment": "neutral",
+            "confidence": 0.0,
+            "reasoning": "Analysis failed: RetryError[<Future at 0x1114383b0 state=finished raised HTTPStatusError>]"
+          },
+          "validation_score": 0.94,
+          "cost": 0.0,
+          "tokens": 0
+        }
+      ]
+    }
+  },
+  "dspy": {},
+  "optimized": {},
+  "comparison": {},
+  "metrics": {}
+}

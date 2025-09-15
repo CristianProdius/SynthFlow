@@ -1,0 +1,136 @@
+{
+  "generated_at": "2025-09-15T15:13:15.467904",
+  "summary": {
+    "total_cost_usd": 0.0068268,
+    "total_entries": 12,
+    "total_tokens": 14220,
+    "model_stats": {
+      "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo": {
+        "total_tokens": 8124,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_cost_usd": 0.00146232,
+        "call_count": 8,
+        "average_tokens_per_call": 1015.5,
+        "average_cost_per_call": 0.00018279
+      },
+      "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo": {
+        "total_tokens": 6096,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_cost_usd": 0.0053644800000000005,
+        "call_count": 4,
+        "average_tokens_per_call": 1524.0,
+        "average_cost_per_call": 0.0013411200000000001
+      }
+    },
+    "session_summary": {
+      "count": 0,
+      "total_cost": 0
+    },
+    "dataset_summary": {
+      "count": 4,
+      "total_cost": 0.0068268
+    }
+  },
+  "sessions": {
+    "total_sessions": 0,
+    "total_cost_usd": 0,
+    "total_tokens": 0,
+    "average_cost_per_session": 0,
+    "sessions": {}
+  },
+  "datasets": {
+    "total_datasets": 4,
+    "total_cost_usd": 0.0068268,
+    "total_tokens": 14220,
+    "total_examples": 12,
+    "average_cost_per_dataset": 0.0017067,
+    "average_cost_per_example": 0.0005689,
+    "datasets": {
+      "baseline_qa_simple": {
+        "dataset_id": "baseline_qa_simple",
+        "total_cost_usd": 0.0001602,
+        "total_tokens": 890,
+        "example_count": 2,
+        "models_used": [
+          "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo"
+        ],
+        "generation_time_seconds": 1.140472,
+        "cost_per_example": 8.01e-05,
+        "breakdown": {
+          "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo": {
+            "cost_usd": 0.0001602,
+            "tokens": 890,
+            "calls": 2
+          }
+        }
+      },
+      "dspy_qa_simple": {
+        "dataset_id": "dspy_qa_simple",
+        "total_cost_usd": 0.00109728,
+        "total_tokens": 6096,
+        "example_count": 4,
+        "models_used": [
+          "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo"
+        ],
+        "generation_time_seconds": 0.008311,
+        "cost_per_example": 0.00027432,
+        "breakdown": {
+          "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo": {
+            "cost_usd": 0.00109728,
+            "tokens": 6096,
+            "calls": 4
+          }
+        }
+      },
+      "baseline_qa_complex": {
+        "dataset_id": "baseline_qa_complex",
+        "total_cost_usd": 0.00020484,
+        "total_tokens": 1138,
+        "example_count": 2,
+        "models_used": [
+          "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo"
+        ],
+        "generation_time_seconds": 2.264555,
+        "cost_per_example": 0.00010242,
+        "breakdown": {
+          "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo": {
+            "cost_usd": 0.00020484,
+            "tokens": 1138,
+            "calls": 2
+          }
+        }
+      },
+      "dspy_qa_complex": {
+        "dataset_id": "dspy_qa_complex",
+        "total_cost_usd": 0.0053644800000000005,
+        "total_tokens": 6096,
+        "example_count": 4,
+        "models_used": [
+          "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo"
+        ],
+        "generation_time_seconds": 0.012978,
+        "cost_per_example": 0.0013411200000000001,
+        "breakdown": {
+          "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo": {
+            "cost_usd": 0.0053644800000000005,
+            "tokens": 6096,
+            "calls": 4
+          }
+        }
+      }
+    }
+  },
+  "model_costs": {
+    "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo": 0.18,
+    "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo": 0.88,
+    "meta-llama/Llama-3.2-11B-Vision-Instruct": 0.18,
+    "mistralai/Mixtral-8x7B-Instruct-v0.1": 0.6,
+    "8B-Instruct-Turbo": 0.18,
+    "11B-Vision-Instruct": 0.18,
+    "70B-Instruct-Turbo": 0.88,
+    "Mixtral-8x7B": 0.6
+  },
+  "history_entries": 12
+}

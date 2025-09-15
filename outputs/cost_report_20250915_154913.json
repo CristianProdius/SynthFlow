@@ -1,0 +1,73 @@
+{
+  "generated_at": "2025-09-15T15:49:13.525941",
+  "summary": {
+    "total_cost_usd": 0.00122496,
+    "total_entries": 2,
+    "total_tokens": 1392,
+    "model_stats": {
+      "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo": {
+        "total_tokens": 1392,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_cost_usd": 0.00122496,
+        "call_count": 2,
+        "average_tokens_per_call": 696.0,
+        "average_cost_per_call": 0.00061248
+      }
+    },
+    "session_summary": {
+      "count": 0,
+      "total_cost": 0
+    },
+    "dataset_summary": {
+      "count": 1,
+      "total_cost": 0.00122496
+    }
+  },
+  "sessions": {
+    "total_sessions": 0,
+    "total_cost_usd": 0,
+    "total_tokens": 0,
+    "average_cost_per_session": 0,
+    "sessions": {}
+  },
+  "datasets": {
+    "total_datasets": 1,
+    "total_cost_usd": 0.00122496,
+    "total_tokens": 1392,
+    "total_examples": 2,
+    "average_cost_per_dataset": 0.00122496,
+    "average_cost_per_example": 0.00061248,
+    "datasets": {
+      "baseline_evaluation": {
+        "dataset_id": "baseline_evaluation",
+        "total_cost_usd": 0.00122496,
+        "total_tokens": 1392,
+        "example_count": 2,
+        "models_used": [
+          "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo"
+        ],
+        "generation_time_seconds": 2.708874,
+        "cost_per_example": 0.00061248,
+        "breakdown": {
+          "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo": {
+            "cost_usd": 0.00122496,
+            "tokens": 1392,
+            "calls": 2
+          }
+        }
+      }
+    }
+  },
+  "model_costs": {
+    "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo": 0.18,
+    "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo": 0.88,
+    "meta-llama/Llama-3.2-11B-Vision-Instruct": 0.18,
+    "mistralai/Mixtral-8x7B-Instruct-v0.1": 0.6,
+    "8B-Instruct-Turbo": 0.18,
+    "11B-Vision-Instruct": 0.18,
+    "70B-Instruct-Turbo": 0.88,
+    "Mixtral-8x7B": 0.6
+  },
+  "history_entries": 2
+}

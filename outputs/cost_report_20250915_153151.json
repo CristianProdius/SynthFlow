@@ -1,0 +1,298 @@
+{
+  "generated_at": "2025-09-15T15:31:51.367659",
+  "summary": {
+    "total_cost_usd": 0.03966273999999997,
+    "total_entries": 90,
+    "total_tokens": 95453,
+    "model_stats": {
+      "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo": {
+        "total_tokens": 41365,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_cost_usd": 0.007445700000000002,
+        "call_count": 50,
+        "average_tokens_per_call": 827.3,
+        "average_cost_per_call": 0.00014891400000000005
+      },
+      "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo": {
+        "total_tokens": 27544,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_cost_usd": 0.024238720000000002,
+        "call_count": 20,
+        "average_tokens_per_call": 1377.2,
+        "average_cost_per_call": 0.001211936
+      },
+      "mistralai/Mixtral-8x7B-Instruct-v0.1": {
+        "total_tokens": 7620,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_cost_usd": 0.004572,
+        "call_count": 10,
+        "average_tokens_per_call": 762.0,
+        "average_cost_per_call": 0.00045719999999999995
+      },
+      "meta-llama/Llama-3.2-11B-Vision-Instruct": {
+        "total_tokens": 18924,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_cost_usd": 0.00340632,
+        "call_count": 10,
+        "average_tokens_per_call": 1892.4,
+        "average_cost_per_call": 0.000340632
+      }
+    },
+    "session_summary": {
+      "count": 0,
+      "total_cost": 0
+    },
+    "dataset_summary": {
+      "count": 12,
+      "total_cost": 0.039662739999999995
+    }
+  },
+  "sessions": {
+    "total_sessions": 0,
+    "total_cost_usd": 0,
+    "total_tokens": 0,
+    "average_cost_per_session": 0,
+    "sessions": {}
+  },
+  "datasets": {
+    "total_datasets": 12,
+    "total_cost_usd": 0.039662739999999995,
+    "total_tokens": 95453,
+    "total_examples": 90,
+    "average_cost_per_dataset": 0.003305228333333333,
+    "average_cost_per_example": 0.0004406971111111111,
+    "datasets": {
+      "baseline_sentiment": {
+        "dataset_id": "baseline_sentiment",
+        "total_cost_usd": 0.00045396,
+        "total_tokens": 2522,
+        "example_count": 5,
+        "models_used": [
+          "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo"
+        ],
+        "generation_time_seconds": 6.759573,
+        "cost_per_example": 9.0792e-05,
+        "breakdown": {
+          "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo": {
+            "cost_usd": 0.00045396,
+            "tokens": 2522,
+            "calls": 5
+          }
+        }
+      },
+      "dspy_sentiment": {
+        "dataset_id": "dspy_sentiment",
+        "total_cost_usd": 0.00175104,
+        "total_tokens": 9728,
+        "example_count": 10,
+        "models_used": [
+          "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo"
+        ],
+        "generation_time_seconds": 0.012984,
+        "cost_per_example": 0.00017510399999999998,
+        "breakdown": {
+          "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo": {
+            "cost_usd": 0.00175104,
+            "tokens": 9728,
+            "calls": 10
+          }
+        }
+      },
+      "baseline_qa_simple": {
+        "dataset_id": "baseline_qa_simple",
+        "total_cost_usd": 0.00040608,
+        "total_tokens": 2256,
+        "example_count": 5,
+        "models_used": [
+          "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo"
+        ],
+        "generation_time_seconds": 4.593473,
+        "cost_per_example": 8.1216e-05,
+        "breakdown": {
+          "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo": {
+            "cost_usd": 0.00040608,
+            "tokens": 2256,
+            "calls": 5
+          }
+        }
+      },
+      "dspy_qa_simple": {
+        "dataset_id": "dspy_qa_simple",
+        "total_cost_usd": 0.0030848399999999997,
+        "total_tokens": 17138,
+        "example_count": 10,
+        "models_used": [
+          "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo"
+        ],
+        "generation_time_seconds": 0.032228,
+        "cost_per_example": 0.000308484,
+        "breakdown": {
+          "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo": {
+            "cost_usd": 0.0030848399999999997,
+            "tokens": 17138,
+            "calls": 10
+          }
+        }
+      },
+      "baseline_qa_complex": {
+        "dataset_id": "baseline_qa_complex",
+        "total_cost_usd": 0.0004984200000000001,
+        "total_tokens": 2769,
+        "example_count": 5,
+        "models_used": [
+          "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo"
+        ],
+        "generation_time_seconds": 6.566399,
+        "cost_per_example": 9.968400000000002e-05,
+        "breakdown": {
+          "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo": {
+            "cost_usd": 0.0004984200000000001,
+            "tokens": 2769,
+            "calls": 5
+          }
+        }
+      },
+      "dspy_qa_complex": {
+        "dataset_id": "dspy_qa_complex",
+        "total_cost_usd": 0.015081440000000002,
+        "total_tokens": 17138,
+        "example_count": 10,
+        "models_used": [
+          "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo"
+        ],
+        "generation_time_seconds": 0.029351,
+        "cost_per_example": 0.001508144,
+        "breakdown": {
+          "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo": {
+            "cost_usd": 0.015081440000000002,
+            "tokens": 17138,
+            "calls": 10
+          }
+        }
+      },
+      "baseline_reasoning": {
+        "dataset_id": "baseline_reasoning",
+        "total_cost_usd": 0.00037116000000000004,
+        "total_tokens": 2062,
+        "example_count": 5,
+        "models_used": [
+          "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo"
+        ],
+        "generation_time_seconds": 6.183888,
+        "cost_per_example": 7.4232e-05,
+        "breakdown": {
+          "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo": {
+            "cost_usd": 0.00037116000000000004,
+            "tokens": 2062,
+            "calls": 5
+          }
+        }
+      },
+      "dspy_reasoning": {
+        "dataset_id": "dspy_reasoning",
+        "total_cost_usd": 0.00915728,
+        "total_tokens": 10406,
+        "example_count": 10,
+        "models_used": [
+          "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo"
+        ],
+        "generation_time_seconds": 0.032055,
+        "cost_per_example": 0.000915728,
+        "breakdown": {
+          "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo": {
+            "cost_usd": 0.00915728,
+            "tokens": 10406,
+            "calls": 10
+          }
+        }
+      },
+      "baseline_instruction": {
+        "dataset_id": "baseline_instruction",
+        "total_cost_usd": 0.00039222,
+        "total_tokens": 2179,
+        "example_count": 5,
+        "models_used": [
+          "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo"
+        ],
+        "generation_time_seconds": 6.272037,
+        "cost_per_example": 7.8444e-05,
+        "breakdown": {
+          "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo": {
+            "cost_usd": 0.00039222,
+            "tokens": 2179,
+            "calls": 5
+          }
+        }
+      },
+      "dspy_instruction": {
+        "dataset_id": "dspy_instruction",
+        "total_cost_usd": 0.004572,
+        "total_tokens": 7620,
+        "example_count": 10,
+        "models_used": [
+          "mistralai/Mixtral-8x7B-Instruct-v0.1"
+        ],
+        "generation_time_seconds": 0.076493,
+        "cost_per_example": 0.00045719999999999995,
+        "breakdown": {
+          "mistralai/Mixtral-8x7B-Instruct-v0.1": {
+            "cost_usd": 0.004572,
+            "tokens": 7620,
+            "calls": 10
+          }
+        }
+      },
+      "baseline_conversation": {
+        "dataset_id": "baseline_conversation",
+        "total_cost_usd": 0.00048798,
+        "total_tokens": 2711,
+        "example_count": 5,
+        "models_used": [
+          "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo"
+        ],
+        "generation_time_seconds": 10.488752,
+        "cost_per_example": 9.7596e-05,
+        "breakdown": {
+          "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo": {
+            "cost_usd": 0.00048798,
+            "tokens": 2711,
+            "calls": 5
+          }
+        }
+      },
+      "dspy_conversation": {
+        "dataset_id": "dspy_conversation",
+        "total_cost_usd": 0.00340632,
+        "total_tokens": 18924,
+        "example_count": 10,
+        "models_used": [
+          "meta-llama/Llama-3.2-11B-Vision-Instruct"
+        ],
+        "generation_time_seconds": 8.947777,
+        "cost_per_example": 0.000340632,
+        "breakdown": {
+          "meta-llama/Llama-3.2-11B-Vision-Instruct": {
+            "cost_usd": 0.00340632,
+            "tokens": 18924,
+            "calls": 10
+          }
+        }
+      }
+    }
+  },
+  "model_costs": {
+    "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo": 0.18,
+    "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo": 0.88,
+    "meta-llama/Llama-3.2-11B-Vision-Instruct": 0.18,
+    "mistralai/Mixtral-8x7B-Instruct-v0.1": 0.6,
+    "8B-Instruct-Turbo": 0.18,
+    "11B-Vision-Instruct": 0.18,
+    "70B-Instruct-Turbo": 0.88,
+    "Mixtral-8x7B": 0.6
+  },
+  "history_entries": 90
+}

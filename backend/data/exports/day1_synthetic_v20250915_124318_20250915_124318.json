@@ -1,0 +1,3970 @@
+{
+  "metadata": {
+    "dataset_id": "day1_synthetic",
+    "version": "20250915_124318",
+    "created_at": "2025-09-15T12:43:18.701688",
+    "description": "Day 1 baseline vs DSPy comparison data",
+    "total_records": 120,
+    "task_distribution": {
+      "sentiment": 20,
+      "qa_simple": 20,
+      "qa_complex": 20,
+      "reasoning": 20,
+      "instruction": 20,
+      "conversation": 20
+    },
+    "approach_distribution": {
+      "baseline": 60,
+      "dspy": 60
+    },
+    "average_validation_score": 0.9825,
+    "total_cost_usd": 0.004133159999999999,
+    "total_tokens": 8262,
+    "models_used": [
+      "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      "meta-llama/Llama-3.2-11B-Vision-Instruct"
+    ],
+    "checksum": null,
+    "parent_version": null,
+    "tags": [
+      "day1",
+      "baseline",
+      "dspy",
+      "comparison"
+    ]
+  },
+  "records": [
+    {
+      "task_type": "sentiment",
+      "approach": "baseline",
+      "input_data": {
+        "text": "This product is amazing!"
+      },
+      "output_data": {
+        "text": "This product is amazing!",
+        "sentiment": "neutral",
+        "confidence": 0.71,
+        "reasoning": "The text contains strong positive indicators suggesting satisfaction."
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:14:29.364963",
+      "record_id": "baseline_sentiment_0",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 1.422e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 79,
+      "metadata": null
+    },
+    {
+      "task_type": "sentiment",
+      "approach": "dspy",
+      "input_data": {
+        "text": "This product is amazing!"
+      },
+      "output_data": {
+        "text": "This product is amazing!",
+        "sentiment": "neutral",
+        "confidence": 0.75,
+        "reasoning": "The text contains strong positive indicators suggesting satisfaction."
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:14:29.866527",
+      "record_id": "dspy_sentiment_0",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 1.206e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 67,
+      "metadata": null
+    },
+    {
+      "task_type": "sentiment",
+      "approach": "baseline",
+      "input_data": {
+        "text": "This product is terrible!"
+      },
+      "output_data": {
+        "text": "This product is amazing!",
+        "sentiment": "neutral",
+        "confidence": 0.86,
+        "reasoning": "The text contains strong positive indicators suggesting satisfaction."
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:14:30.367521",
+      "record_id": "baseline_sentiment_1",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 1.422e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 79,
+      "metadata": null
+    },
+    {
+      "task_type": "sentiment",
+      "approach": "dspy",
+      "input_data": {
+        "text": "This product is terrible!"
+      },
+      "output_data": {
+        "text": "This product is amazing!",
+        "sentiment": "neutral",
+        "confidence": 0.72,
+        "reasoning": "The text contains strong positive indicators suggesting satisfaction."
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:14:30.869022",
+      "record_id": "dspy_sentiment_1",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 1.206e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 67,
+      "metadata": null
+    },
+    {
+      "task_type": "sentiment",
+      "approach": "baseline",
+      "input_data": {
+        "text": "This product is okay!"
+      },
+      "output_data": {
+        "text": "This product is amazing!",
+        "sentiment": "negative",
+        "confidence": 0.8,
+        "reasoning": "The text contains strong positive indicators suggesting satisfaction."
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:14:31.370731",
+      "record_id": "baseline_sentiment_2",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 1.422e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 79,
+      "metadata": null
+    },
+    {
+      "task_type": "sentiment",
+      "approach": "dspy",
+      "input_data": {
+        "text": "This product is okay!"
+      },
+      "output_data": {
+        "text": "This product is amazing!",
+        "sentiment": "positive",
+        "confidence": 0.82,
+        "reasoning": "The text contains strong positive indicators suggesting satisfaction."
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:14:31.872210",
+      "record_id": "dspy_sentiment_2",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 1.206e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 67,
+      "metadata": null
+    },
+    {
+      "task_type": "sentiment",
+      "approach": "baseline",
+      "input_data": {
+        "text": "This product is fantastic!"
+      },
+      "output_data": {
+        "text": "This product is amazing!",
+        "sentiment": "neutral",
+        "confidence": 0.84,
+        "reasoning": "The text contains strong positive indicators suggesting satisfaction."
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:14:32.373672",
+      "record_id": "baseline_sentiment_3",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 1.422e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 79,
+      "metadata": null
+    },
+    {
+      "task_type": "sentiment",
+      "approach": "dspy",
+      "input_data": {
+        "text": "This product is fantastic!"
+      },
+      "output_data": {
+        "text": "This product is amazing!",
+        "sentiment": "neutral",
+        "confidence": 0.84,
+        "reasoning": "The text contains strong positive indicators suggesting satisfaction."
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:14:32.875073",
+      "record_id": "dspy_sentiment_3",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 1.206e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 67,
+      "metadata": null
+    },
+    {
+      "task_type": "sentiment",
+      "approach": "baseline",
+      "input_data": {
+        "text": "This product is disappointing!"
+      },
+      "output_data": {
+        "text": "This product is amazing!",
+        "sentiment": "neutral",
+        "confidence": 0.81,
+        "reasoning": "The text contains strong positive indicators suggesting satisfaction."
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:14:33.376034",
+      "record_id": "baseline_sentiment_4",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 1.422e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 79,
+      "metadata": null
+    },
+    {
+      "task_type": "sentiment",
+      "approach": "dspy",
+      "input_data": {
+        "text": "This product is disappointing!"
+      },
+      "output_data": {
+        "text": "This product is amazing!",
+        "sentiment": "positive",
+        "confidence": 0.91,
+        "reasoning": "The text contains strong positive indicators suggesting satisfaction."
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:14:33.877467",
+      "record_id": "dspy_sentiment_4",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 1.206e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 67,
+      "metadata": null
+    },
+    {
+      "task_type": "sentiment",
+      "approach": "baseline",
+      "input_data": {
+        "text": "This product is amazing!"
+      },
+      "output_data": {
+        "text": "This product is amazing!",
+        "sentiment": "neutral",
+        "confidence": 0.73,
+        "reasoning": "The text contains strong positive indicators suggesting satisfaction."
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:14:34.378951",
+      "record_id": "baseline_sentiment_5",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 1.422e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 79,
+      "metadata": null
+    },
+    {
+      "task_type": "sentiment",
+      "approach": "dspy",
+      "input_data": {
+        "text": "This product is amazing!"
+      },
+      "output_data": {
+        "text": "This product is amazing!",
+        "sentiment": "positive",
+        "confidence": 0.74,
+        "reasoning": "The text contains strong positive indicators suggesting satisfaction."
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:14:34.879446",
+      "record_id": "dspy_sentiment_5",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 1.206e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 67,
+      "metadata": null
+    },
+    {
+      "task_type": "sentiment",
+      "approach": "baseline",
+      "input_data": {
+        "text": "This product is terrible!"
+      },
+      "output_data": {
+        "text": "This product is amazing!",
+        "sentiment": "positive",
+        "confidence": 0.7,
+        "reasoning": "The text contains strong positive indicators suggesting satisfaction."
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:14:35.380411",
+      "record_id": "baseline_sentiment_6",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 1.422e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 79,
+      "metadata": null
+    },
+    {
+      "task_type": "sentiment",
+      "approach": "dspy",
+      "input_data": {
+        "text": "This product is terrible!"
+      },
+      "output_data": {
+        "text": "This product is amazing!",
+        "sentiment": "negative",
+        "confidence": 0.72,
+        "reasoning": "The text contains strong positive indicators suggesting satisfaction."
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:14:35.882074",
+      "record_id": "dspy_sentiment_6",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 1.206e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 67,
+      "metadata": null
+    },
+    {
+      "task_type": "sentiment",
+      "approach": "baseline",
+      "input_data": {
+        "text": "This product is okay!"
+      },
+      "output_data": {
+        "text": "This product is amazing!",
+        "sentiment": "positive",
+        "confidence": 0.85,
+        "reasoning": "The text contains strong positive indicators suggesting satisfaction."
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:14:36.383734",
+      "record_id": "baseline_sentiment_7",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 1.422e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 79,
+      "metadata": null
+    },
+    {
+      "task_type": "sentiment",
+      "approach": "dspy",
+      "input_data": {
+        "text": "This product is okay!"
+      },
+      "output_data": {
+        "text": "This product is amazing!",
+        "sentiment": "positive",
+        "confidence": 0.81,
+        "reasoning": "The text contains strong positive indicators suggesting satisfaction."
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:14:36.885200",
+      "record_id": "dspy_sentiment_7",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 1.206e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 67,
+      "metadata": null
+    },
+    {
+      "task_type": "sentiment",
+      "approach": "baseline",
+      "input_data": {
+        "text": "This product is fantastic!"
+      },
+      "output_data": {
+        "text": "This product is amazing!",
+        "sentiment": "positive",
+        "confidence": 0.81,
+        "reasoning": "The text contains strong positive indicators suggesting satisfaction."
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:14:37.386097",
+      "record_id": "baseline_sentiment_8",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 1.422e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 79,
+      "metadata": null
+    },
+    {
+      "task_type": "sentiment",
+      "approach": "dspy",
+      "input_data": {
+        "text": "This product is fantastic!"
+      },
+      "output_data": {
+        "text": "This product is amazing!",
+        "sentiment": "negative",
+        "confidence": 0.91,
+        "reasoning": "The text contains strong positive indicators suggesting satisfaction."
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:14:37.887762",
+      "record_id": "dspy_sentiment_8",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 1.206e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 67,
+      "metadata": null
+    },
+    {
+      "task_type": "sentiment",
+      "approach": "baseline",
+      "input_data": {
+        "text": "This product is disappointing!"
+      },
+      "output_data": {
+        "text": "This product is amazing!",
+        "sentiment": "negative",
+        "confidence": 0.72,
+        "reasoning": "The text contains strong positive indicators suggesting satisfaction."
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:14:38.389441",
+      "record_id": "baseline_sentiment_9",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 1.422e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 79,
+      "metadata": null
+    },
+    {
+      "task_type": "sentiment",
+      "approach": "dspy",
+      "input_data": {
+        "text": "This product is disappointing!"
+      },
+      "output_data": {
+        "text": "This product is amazing!",
+        "sentiment": "neutral",
+        "confidence": 0.89,
+        "reasoning": "The text contains strong positive indicators suggesting satisfaction."
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:14:38.890928",
+      "record_id": "dspy_sentiment_9",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 1.206e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 67,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_simple",
+      "approach": "baseline",
+      "input_data": {
+        "context": "The sky is blue."
+      },
+      "output_data": {
+        "context": "The Earth orbits around the Sun.",
+        "questions": [
+          {
+            "question": "What does Earth orbit around?",
+            "answer": "The Sun",
+            "relevance_score": 0.95
+          }
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:14:39.392643",
+      "record_id": "baseline_qa_simple_0",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 1.1699999999999998e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 65,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_simple",
+      "approach": "dspy",
+      "input_data": {
+        "context": "The sky is blue."
+      },
+      "output_data": {
+        "context": "The Earth orbits around the Sun.",
+        "questions": [
+          {
+            "question": "What does Earth orbit around?",
+            "answer": "The Sun",
+            "relevance_score": 0.95
+          }
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:14:39.894103",
+      "record_id": "dspy_qa_simple_0",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 1.224e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 68,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_simple",
+      "approach": "baseline",
+      "input_data": {
+        "context": "The grass is green."
+      },
+      "output_data": {
+        "context": "The Earth orbits around the Sun.",
+        "questions": [
+          {
+            "question": "What does Earth orbit around?",
+            "answer": "The Sun",
+            "relevance_score": 0.95
+          }
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:14:40.395777",
+      "record_id": "baseline_qa_simple_1",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 1.1699999999999998e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 65,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_simple",
+      "approach": "dspy",
+      "input_data": {
+        "context": "The grass is green."
+      },
+      "output_data": {
+        "context": "The Earth orbits around the Sun.",
+        "questions": [
+          {
+            "question": "What does Earth orbit around?",
+            "answer": "The Sun",
+            "relevance_score": 0.95
+          }
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:14:40.897522",
+      "record_id": "dspy_qa_simple_1",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 1.224e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 68,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_simple",
+      "approach": "baseline",
+      "input_data": {
+        "context": "The sun is bright."
+      },
+      "output_data": {
+        "context": "The Earth orbits around the Sun.",
+        "questions": [
+          {
+            "question": "What does Earth orbit around?",
+            "answer": "The Sun",
+            "relevance_score": 0.95
+          }
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:14:41.399172",
+      "record_id": "baseline_qa_simple_2",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 1.1699999999999998e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 65,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_simple",
+      "approach": "dspy",
+      "input_data": {
+        "context": "The sun is bright."
+      },
+      "output_data": {
+        "context": "The Earth orbits around the Sun.",
+        "questions": [
+          {
+            "question": "What does Earth orbit around?",
+            "answer": "The Sun",
+            "relevance_score": 0.95
+          }
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:14:41.899908",
+      "record_id": "dspy_qa_simple_2",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 1.224e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 68,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_simple",
+      "approach": "baseline",
+      "input_data": {
+        "context": "The ocean is vast."
+      },
+      "output_data": {
+        "context": "The Earth orbits around the Sun.",
+        "questions": [
+          {
+            "question": "What does Earth orbit around?",
+            "answer": "The Sun",
+            "relevance_score": 0.95
+          }
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:14:42.401398",
+      "record_id": "baseline_qa_simple_3",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 1.1699999999999998e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 65,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_simple",
+      "approach": "dspy",
+      "input_data": {
+        "context": "The ocean is vast."
+      },
+      "output_data": {
+        "context": "The Earth orbits around the Sun.",
+        "questions": [
+          {
+            "question": "What does Earth orbit around?",
+            "answer": "The Sun",
+            "relevance_score": 0.95
+          }
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:14:42.902842",
+      "record_id": "dspy_qa_simple_3",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 1.224e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 68,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_simple",
+      "approach": "baseline",
+      "input_data": {
+        "context": "The mountain is tall."
+      },
+      "output_data": {
+        "context": "The Earth orbits around the Sun.",
+        "questions": [
+          {
+            "question": "What does Earth orbit around?",
+            "answer": "The Sun",
+            "relevance_score": 0.95
+          }
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:14:43.404494",
+      "record_id": "baseline_qa_simple_4",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 1.1699999999999998e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 65,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_simple",
+      "approach": "dspy",
+      "input_data": {
+        "context": "The mountain is tall."
+      },
+      "output_data": {
+        "context": "The Earth orbits around the Sun.",
+        "questions": [
+          {
+            "question": "What does Earth orbit around?",
+            "answer": "The Sun",
+            "relevance_score": 0.95
+          }
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:14:43.905952",
+      "record_id": "dspy_qa_simple_4",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 1.224e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 68,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_simple",
+      "approach": "baseline",
+      "input_data": {
+        "context": "The sky is blue."
+      },
+      "output_data": {
+        "context": "The Earth orbits around the Sun.",
+        "questions": [
+          {
+            "question": "What does Earth orbit around?",
+            "answer": "The Sun",
+            "relevance_score": 0.95
+          }
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:14:44.407595",
+      "record_id": "baseline_qa_simple_5",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 1.1699999999999998e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 65,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_simple",
+      "approach": "dspy",
+      "input_data": {
+        "context": "The sky is blue."
+      },
+      "output_data": {
+        "context": "The Earth orbits around the Sun.",
+        "questions": [
+          {
+            "question": "What does Earth orbit around?",
+            "answer": "The Sun",
+            "relevance_score": 0.95
+          }
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:14:44.908267",
+      "record_id": "dspy_qa_simple_5",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 1.224e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 68,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_simple",
+      "approach": "baseline",
+      "input_data": {
+        "context": "The grass is green."
+      },
+      "output_data": {
+        "context": "The Earth orbits around the Sun.",
+        "questions": [
+          {
+            "question": "What does Earth orbit around?",
+            "answer": "The Sun",
+            "relevance_score": 0.95
+          }
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:14:45.409591",
+      "record_id": "baseline_qa_simple_6",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 1.1699999999999998e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 65,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_simple",
+      "approach": "dspy",
+      "input_data": {
+        "context": "The grass is green."
+      },
+      "output_data": {
+        "context": "The Earth orbits around the Sun.",
+        "questions": [
+          {
+            "question": "What does Earth orbit around?",
+            "answer": "The Sun",
+            "relevance_score": 0.95
+          }
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:14:45.910824",
+      "record_id": "dspy_qa_simple_6",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 1.224e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 68,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_simple",
+      "approach": "baseline",
+      "input_data": {
+        "context": "The sun is bright."
+      },
+      "output_data": {
+        "context": "The Earth orbits around the Sun.",
+        "questions": [
+          {
+            "question": "What does Earth orbit around?",
+            "answer": "The Sun",
+            "relevance_score": 0.95
+          }
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:14:46.412361",
+      "record_id": "baseline_qa_simple_7",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 1.1699999999999998e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 65,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_simple",
+      "approach": "dspy",
+      "input_data": {
+        "context": "The sun is bright."
+      },
+      "output_data": {
+        "context": "The Earth orbits around the Sun.",
+        "questions": [
+          {
+            "question": "What does Earth orbit around?",
+            "answer": "The Sun",
+            "relevance_score": 0.95
+          }
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:14:46.913851",
+      "record_id": "dspy_qa_simple_7",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 1.224e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 68,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_simple",
+      "approach": "baseline",
+      "input_data": {
+        "context": "The ocean is vast."
+      },
+      "output_data": {
+        "context": "The Earth orbits around the Sun.",
+        "questions": [
+          {
+            "question": "What does Earth orbit around?",
+            "answer": "The Sun",
+            "relevance_score": 0.95
+          }
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:14:47.415236",
+      "record_id": "baseline_qa_simple_8",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 1.1699999999999998e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 65,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_simple",
+      "approach": "dspy",
+      "input_data": {
+        "context": "The ocean is vast."
+      },
+      "output_data": {
+        "context": "The Earth orbits around the Sun.",
+        "questions": [
+          {
+            "question": "What does Earth orbit around?",
+            "answer": "The Sun",
+            "relevance_score": 0.95
+          }
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:14:47.916863",
+      "record_id": "dspy_qa_simple_8",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 1.224e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 68,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_simple",
+      "approach": "baseline",
+      "input_data": {
+        "context": "The mountain is tall."
+      },
+      "output_data": {
+        "context": "The Earth orbits around the Sun.",
+        "questions": [
+          {
+            "question": "What does Earth orbit around?",
+            "answer": "The Sun",
+            "relevance_score": 0.95
+          }
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:14:48.418520",
+      "record_id": "baseline_qa_simple_9",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 1.1699999999999998e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 65,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_simple",
+      "approach": "dspy",
+      "input_data": {
+        "context": "The mountain is tall."
+      },
+      "output_data": {
+        "context": "The Earth orbits around the Sun.",
+        "questions": [
+          {
+            "question": "What does Earth orbit around?",
+            "answer": "The Sun",
+            "relevance_score": 0.95
+          }
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:14:48.920205",
+      "record_id": "dspy_qa_simple_9",
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 1.224e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 68,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_complex",
+      "approach": "baseline",
+      "input_data": {
+        "context": "In ML, data quality is important because models learn from data."
+      },
+      "output_data": {
+        "context": "Machine learning models learn patterns from data through training.",
+        "questions": [
+          {
+            "question": "How do ML models acquire knowledge?",
+            "answer": "Through training on data to learn patterns",
+            "difficulty": "medium",
+            "reasoning_required": true
+          }
+        ],
+        "relevance_scores": [
+          0.92
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:14:50.422092",
+      "record_id": "baseline_qa_complex_0",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 8.448e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 96,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_complex",
+      "approach": "dspy",
+      "input_data": {
+        "context": "In ML, data quality is important because models learn from data."
+      },
+      "output_data": {
+        "response": "Generic response for testing"
+      },
+      "metrics": {
+        "validation_score": 0.91,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 3
+      },
+      "timestamp": "2025-09-15T12:14:51.923744",
+      "record_id": "dspy_qa_complex_0",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.91,
+      "cost_usd": 3.0799999999999996e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 35,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_complex",
+      "approach": "baseline",
+      "input_data": {
+        "context": "In physics, energy is important because it drives all processes."
+      },
+      "output_data": {
+        "context": "Machine learning models learn patterns from data through training.",
+        "questions": [
+          {
+            "question": "How do ML models acquire knowledge?",
+            "answer": "Through training on data to learn patterns",
+            "difficulty": "medium",
+            "reasoning_required": true
+          }
+        ],
+        "relevance_scores": [
+          0.92
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:14:53.425480",
+      "record_id": "baseline_qa_complex_1",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 8.272e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 94,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_complex",
+      "approach": "dspy",
+      "input_data": {
+        "context": "In physics, energy is important because it drives all processes."
+      },
+      "output_data": {
+        "response": "Generic response for testing"
+      },
+      "metrics": {
+        "validation_score": 0.91,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 3
+      },
+      "timestamp": "2025-09-15T12:14:54.926472",
+      "record_id": "dspy_qa_complex_1",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.91,
+      "cost_usd": 2.9040000000000003e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 33,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_complex",
+      "approach": "baseline",
+      "input_data": {
+        "context": "In biology, DNA is important because it contains genetic information."
+      },
+      "output_data": {
+        "context": "Machine learning models learn patterns from data through training.",
+        "questions": [
+          {
+            "question": "How do ML models acquire knowledge?",
+            "answer": "Through training on data to learn patterns",
+            "difficulty": "medium",
+            "reasoning_required": true
+          }
+        ],
+        "relevance_scores": [
+          0.92
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:14:56.428242",
+      "record_id": "baseline_qa_complex_2",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 8.272e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 94,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_complex",
+      "approach": "dspy",
+      "input_data": {
+        "context": "In biology, DNA is important because it contains genetic information."
+      },
+      "output_data": {
+        "response": "Generic response for testing"
+      },
+      "metrics": {
+        "validation_score": 0.91,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 3
+      },
+      "timestamp": "2025-09-15T12:14:57.928863",
+      "record_id": "dspy_qa_complex_2",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.91,
+      "cost_usd": 2.9040000000000003e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 33,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_complex",
+      "approach": "baseline",
+      "input_data": {
+        "context": "In economics, supply and demand is important because they determine prices."
+      },
+      "output_data": {
+        "context": "Machine learning models learn patterns from data through training.",
+        "questions": [
+          {
+            "question": "How do ML models acquire knowledge?",
+            "answer": "Through training on data to learn patterns",
+            "difficulty": "medium",
+            "reasoning_required": true
+          }
+        ],
+        "relevance_scores": [
+          0.92
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:14:59.430681",
+      "record_id": "baseline_qa_complex_3",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 8.448e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 96,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_complex",
+      "approach": "dspy",
+      "input_data": {
+        "context": "In economics, supply and demand is important because they determine prices."
+      },
+      "output_data": {
+        "response": "Generic response for testing"
+      },
+      "metrics": {
+        "validation_score": 0.91,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 3
+      },
+      "timestamp": "2025-09-15T12:15:00.932278",
+      "record_id": "dspy_qa_complex_3",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.91,
+      "cost_usd": 3.0799999999999996e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 35,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_complex",
+      "approach": "baseline",
+      "input_data": {
+        "context": "In psychology, cognition is important because it shapes behavior."
+      },
+      "output_data": {
+        "context": "Machine learning models learn patterns from data through training.",
+        "questions": [
+          {
+            "question": "How do ML models acquire knowledge?",
+            "answer": "Through training on data to learn patterns",
+            "difficulty": "medium",
+            "reasoning_required": true
+          }
+        ],
+        "relevance_scores": [
+          0.92
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:15:02.434059",
+      "record_id": "baseline_qa_complex_4",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 8.184e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 93,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_complex",
+      "approach": "dspy",
+      "input_data": {
+        "context": "In psychology, cognition is important because it shapes behavior."
+      },
+      "output_data": {
+        "response": "Generic response for testing"
+      },
+      "metrics": {
+        "validation_score": 0.91,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 3
+      },
+      "timestamp": "2025-09-15T12:15:03.935685",
+      "record_id": "dspy_qa_complex_4",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.91,
+      "cost_usd": 2.8159999999999998e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 32,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_complex",
+      "approach": "baseline",
+      "input_data": {
+        "context": "In ML, data quality is important because models learn from data."
+      },
+      "output_data": {
+        "context": "Machine learning models learn patterns from data through training.",
+        "questions": [
+          {
+            "question": "How do ML models acquire knowledge?",
+            "answer": "Through training on data to learn patterns",
+            "difficulty": "medium",
+            "reasoning_required": true
+          }
+        ],
+        "relevance_scores": [
+          0.92
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:15:05.437450",
+      "record_id": "baseline_qa_complex_5",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 8.448e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 96,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_complex",
+      "approach": "dspy",
+      "input_data": {
+        "context": "In ML, data quality is important because models learn from data."
+      },
+      "output_data": {
+        "response": "Generic response for testing"
+      },
+      "metrics": {
+        "validation_score": 0.91,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 3
+      },
+      "timestamp": "2025-09-15T12:15:06.939010",
+      "record_id": "dspy_qa_complex_5",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.91,
+      "cost_usd": 3.0799999999999996e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 35,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_complex",
+      "approach": "baseline",
+      "input_data": {
+        "context": "In physics, energy is important because it drives all processes."
+      },
+      "output_data": {
+        "context": "Machine learning models learn patterns from data through training.",
+        "questions": [
+          {
+            "question": "How do ML models acquire knowledge?",
+            "answer": "Through training on data to learn patterns",
+            "difficulty": "medium",
+            "reasoning_required": true
+          }
+        ],
+        "relevance_scores": [
+          0.92
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:15:08.440007",
+      "record_id": "baseline_qa_complex_6",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 8.272e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 94,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_complex",
+      "approach": "dspy",
+      "input_data": {
+        "context": "In physics, energy is important because it drives all processes."
+      },
+      "output_data": {
+        "response": "Generic response for testing"
+      },
+      "metrics": {
+        "validation_score": 0.91,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 3
+      },
+      "timestamp": "2025-09-15T12:15:09.941585",
+      "record_id": "dspy_qa_complex_6",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.91,
+      "cost_usd": 2.9040000000000003e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 33,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_complex",
+      "approach": "baseline",
+      "input_data": {
+        "context": "In biology, DNA is important because it contains genetic information."
+      },
+      "output_data": {
+        "context": "Machine learning models learn patterns from data through training.",
+        "questions": [
+          {
+            "question": "How do ML models acquire knowledge?",
+            "answer": "Through training on data to learn patterns",
+            "difficulty": "medium",
+            "reasoning_required": true
+          }
+        ],
+        "relevance_scores": [
+          0.92
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:15:11.443004",
+      "record_id": "baseline_qa_complex_7",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 8.272e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 94,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_complex",
+      "approach": "dspy",
+      "input_data": {
+        "context": "In biology, DNA is important because it contains genetic information."
+      },
+      "output_data": {
+        "response": "Generic response for testing"
+      },
+      "metrics": {
+        "validation_score": 0.91,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 3
+      },
+      "timestamp": "2025-09-15T12:15:12.944507",
+      "record_id": "dspy_qa_complex_7",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.91,
+      "cost_usd": 2.9040000000000003e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 33,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_complex",
+      "approach": "baseline",
+      "input_data": {
+        "context": "In economics, supply and demand is important because they determine prices."
+      },
+      "output_data": {
+        "context": "Machine learning models learn patterns from data through training.",
+        "questions": [
+          {
+            "question": "How do ML models acquire knowledge?",
+            "answer": "Through training on data to learn patterns",
+            "difficulty": "medium",
+            "reasoning_required": true
+          }
+        ],
+        "relevance_scores": [
+          0.92
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:15:14.446031",
+      "record_id": "baseline_qa_complex_8",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 8.448e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 96,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_complex",
+      "approach": "dspy",
+      "input_data": {
+        "context": "In economics, supply and demand is important because they determine prices."
+      },
+      "output_data": {
+        "response": "Generic response for testing"
+      },
+      "metrics": {
+        "validation_score": 0.91,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 3
+      },
+      "timestamp": "2025-09-15T12:15:15.947500",
+      "record_id": "dspy_qa_complex_8",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.91,
+      "cost_usd": 3.0799999999999996e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 35,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_complex",
+      "approach": "baseline",
+      "input_data": {
+        "context": "In psychology, cognition is important because it shapes behavior."
+      },
+      "output_data": {
+        "context": "Machine learning models learn patterns from data through training.",
+        "questions": [
+          {
+            "question": "How do ML models acquire knowledge?",
+            "answer": "Through training on data to learn patterns",
+            "difficulty": "medium",
+            "reasoning_required": true
+          }
+        ],
+        "relevance_scores": [
+          0.92
+        ]
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:15:17.449306",
+      "record_id": "baseline_qa_complex_9",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 1.0,
+      "cost_usd": 8.184e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 93,
+      "metadata": null
+    },
+    {
+      "task_type": "qa_complex",
+      "approach": "dspy",
+      "input_data": {
+        "context": "In psychology, cognition is important because it shapes behavior."
+      },
+      "output_data": {
+        "response": "Generic response for testing"
+      },
+      "metrics": {
+        "validation_score": 0.91,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 3
+      },
+      "timestamp": "2025-09-15T12:15:18.950702",
+      "record_id": "dspy_qa_complex_9",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.91,
+      "cost_usd": 2.8159999999999998e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 32,
+      "metadata": null
+    },
+    {
+      "task_type": "reasoning",
+      "approach": "baseline",
+      "input_data": {
+        "problem": "Calculate 15 + 27"
+      },
+      "output_data": {
+        "problem": "Calculate the sum of 15 and 27",
+        "reasoning_steps": [
+          {
+            "step": 1,
+            "explanation": "Identify the numbers to add: 15 and 27"
+          },
+          {
+            "step": 2,
+            "explanation": "Add the units: 5 + 7 = 12, carry 1"
+          },
+          {
+            "step": 3,
+            "explanation": "Add the tens: 1 + 2 + 1 = 4"
+          }
+        ],
+        "solution": "42",
+        "confidence": 1.0
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:15:20.451444",
+      "record_id": "baseline_reasoning_0",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 9.151999999999999e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 104,
+      "metadata": null
+    },
+    {
+      "task_type": "reasoning",
+      "approach": "dspy",
+      "input_data": {
+        "problem": "Calculate 15 + 27"
+      },
+      "output_data": {
+        "problem": "Calculate the sum of 15 and 27",
+        "reasoning_steps": [
+          {
+            "step": 1,
+            "explanation": "Identify the numbers to add: 15 and 27"
+          },
+          {
+            "step": 2,
+            "explanation": "Add the units: 5 + 7 = 12, carry 1"
+          },
+          {
+            "step": 3,
+            "explanation": "Add the tens: 1 + 2 + 1 = 4"
+          }
+        ],
+        "solution": "42",
+        "confidence": 1.0
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:15:21.953251",
+      "record_id": "dspy_reasoning_0",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 7.392e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 84,
+      "metadata": null
+    },
+    {
+      "task_type": "reasoning",
+      "approach": "baseline",
+      "input_data": {
+        "problem": "Calculate 38 + 45"
+      },
+      "output_data": {
+        "problem": "Calculate the sum of 15 and 27",
+        "reasoning_steps": [
+          {
+            "step": 1,
+            "explanation": "Identify the numbers to add: 15 and 27"
+          },
+          {
+            "step": 2,
+            "explanation": "Add the units: 5 + 7 = 12, carry 1"
+          },
+          {
+            "step": 3,
+            "explanation": "Add the tens: 1 + 2 + 1 = 4"
+          }
+        ],
+        "solution": "42",
+        "confidence": 1.0
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:15:23.454799",
+      "record_id": "baseline_reasoning_1",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 9.151999999999999e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 104,
+      "metadata": null
+    },
+    {
+      "task_type": "reasoning",
+      "approach": "dspy",
+      "input_data": {
+        "problem": "Calculate 38 + 45"
+      },
+      "output_data": {
+        "problem": "Calculate the sum of 15 and 27",
+        "reasoning_steps": [
+          {
+            "step": 1,
+            "explanation": "Identify the numbers to add: 15 and 27"
+          },
+          {
+            "step": 2,
+            "explanation": "Add the units: 5 + 7 = 12, carry 1"
+          },
+          {
+            "step": 3,
+            "explanation": "Add the tens: 1 + 2 + 1 = 4"
+          }
+        ],
+        "solution": "42",
+        "confidence": 1.0
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:15:24.956676",
+      "record_id": "dspy_reasoning_1",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 7.392e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 84,
+      "metadata": null
+    },
+    {
+      "task_type": "reasoning",
+      "approach": "baseline",
+      "input_data": {
+        "problem": "Calculate 123 + 456"
+      },
+      "output_data": {
+        "problem": "Calculate the sum of 15 and 27",
+        "reasoning_steps": [
+          {
+            "step": 1,
+            "explanation": "Identify the numbers to add: 15 and 27"
+          },
+          {
+            "step": 2,
+            "explanation": "Add the units: 5 + 7 = 12, carry 1"
+          },
+          {
+            "step": 3,
+            "explanation": "Add the tens: 1 + 2 + 1 = 4"
+          }
+        ],
+        "solution": "42",
+        "confidence": 1.0
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:15:26.458132",
+      "record_id": "baseline_reasoning_2",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 9.151999999999999e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 104,
+      "metadata": null
+    },
+    {
+      "task_type": "reasoning",
+      "approach": "dspy",
+      "input_data": {
+        "problem": "Calculate 123 + 456"
+      },
+      "output_data": {
+        "problem": "Calculate the sum of 15 and 27",
+        "reasoning_steps": [
+          {
+            "step": 1,
+            "explanation": "Identify the numbers to add: 15 and 27"
+          },
+          {
+            "step": 2,
+            "explanation": "Add the units: 5 + 7 = 12, carry 1"
+          },
+          {
+            "step": 3,
+            "explanation": "Add the tens: 1 + 2 + 1 = 4"
+          }
+        ],
+        "solution": "42",
+        "confidence": 1.0
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:15:27.959978",
+      "record_id": "dspy_reasoning_2",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 7.392e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 84,
+      "metadata": null
+    },
+    {
+      "task_type": "reasoning",
+      "approach": "baseline",
+      "input_data": {
+        "problem": "Calculate 999 + 1"
+      },
+      "output_data": {
+        "problem": "Calculate the sum of 15 and 27",
+        "reasoning_steps": [
+          {
+            "step": 1,
+            "explanation": "Identify the numbers to add: 15 and 27"
+          },
+          {
+            "step": 2,
+            "explanation": "Add the units: 5 + 7 = 12, carry 1"
+          },
+          {
+            "step": 3,
+            "explanation": "Add the tens: 1 + 2 + 1 = 4"
+          }
+        ],
+        "solution": "42",
+        "confidence": 1.0
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:15:29.460776",
+      "record_id": "baseline_reasoning_3",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 9.151999999999999e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 104,
+      "metadata": null
+    },
+    {
+      "task_type": "reasoning",
+      "approach": "dspy",
+      "input_data": {
+        "problem": "Calculate 999 + 1"
+      },
+      "output_data": {
+        "problem": "Calculate the sum of 15 and 27",
+        "reasoning_steps": [
+          {
+            "step": 1,
+            "explanation": "Identify the numbers to add: 15 and 27"
+          },
+          {
+            "step": 2,
+            "explanation": "Add the units: 5 + 7 = 12, carry 1"
+          },
+          {
+            "step": 3,
+            "explanation": "Add the tens: 1 + 2 + 1 = 4"
+          }
+        ],
+        "solution": "42",
+        "confidence": 1.0
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:15:30.968608",
+      "record_id": "dspy_reasoning_3",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 7.392e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 84,
+      "metadata": null
+    },
+    {
+      "task_type": "reasoning",
+      "approach": "baseline",
+      "input_data": {
+        "problem": "Calculate 50 + 50"
+      },
+      "output_data": {
+        "problem": "Calculate the sum of 15 and 27",
+        "reasoning_steps": [
+          {
+            "step": 1,
+            "explanation": "Identify the numbers to add: 15 and 27"
+          },
+          {
+            "step": 2,
+            "explanation": "Add the units: 5 + 7 = 12, carry 1"
+          },
+          {
+            "step": 3,
+            "explanation": "Add the tens: 1 + 2 + 1 = 4"
+          }
+        ],
+        "solution": "42",
+        "confidence": 1.0
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:15:32.469127",
+      "record_id": "baseline_reasoning_4",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 9.151999999999999e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 104,
+      "metadata": null
+    },
+    {
+      "task_type": "reasoning",
+      "approach": "dspy",
+      "input_data": {
+        "problem": "Calculate 50 + 50"
+      },
+      "output_data": {
+        "problem": "Calculate the sum of 15 and 27",
+        "reasoning_steps": [
+          {
+            "step": 1,
+            "explanation": "Identify the numbers to add: 15 and 27"
+          },
+          {
+            "step": 2,
+            "explanation": "Add the units: 5 + 7 = 12, carry 1"
+          },
+          {
+            "step": 3,
+            "explanation": "Add the tens: 1 + 2 + 1 = 4"
+          }
+        ],
+        "solution": "42",
+        "confidence": 1.0
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:15:33.970995",
+      "record_id": "dspy_reasoning_4",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 7.392e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 84,
+      "metadata": null
+    },
+    {
+      "task_type": "reasoning",
+      "approach": "baseline",
+      "input_data": {
+        "problem": "Calculate 15 + 27"
+      },
+      "output_data": {
+        "problem": "Calculate the sum of 15 and 27",
+        "reasoning_steps": [
+          {
+            "step": 1,
+            "explanation": "Identify the numbers to add: 15 and 27"
+          },
+          {
+            "step": 2,
+            "explanation": "Add the units: 5 + 7 = 12, carry 1"
+          },
+          {
+            "step": 3,
+            "explanation": "Add the tens: 1 + 2 + 1 = 4"
+          }
+        ],
+        "solution": "42",
+        "confidence": 1.0
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:15:35.472432",
+      "record_id": "baseline_reasoning_5",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 9.151999999999999e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 104,
+      "metadata": null
+    },
+    {
+      "task_type": "reasoning",
+      "approach": "dspy",
+      "input_data": {
+        "problem": "Calculate 15 + 27"
+      },
+      "output_data": {
+        "problem": "Calculate the sum of 15 and 27",
+        "reasoning_steps": [
+          {
+            "step": 1,
+            "explanation": "Identify the numbers to add: 15 and 27"
+          },
+          {
+            "step": 2,
+            "explanation": "Add the units: 5 + 7 = 12, carry 1"
+          },
+          {
+            "step": 3,
+            "explanation": "Add the tens: 1 + 2 + 1 = 4"
+          }
+        ],
+        "solution": "42",
+        "confidence": 1.0
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:15:36.974193",
+      "record_id": "dspy_reasoning_5",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 7.392e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 84,
+      "metadata": null
+    },
+    {
+      "task_type": "reasoning",
+      "approach": "baseline",
+      "input_data": {
+        "problem": "Calculate 38 + 45"
+      },
+      "output_data": {
+        "problem": "Calculate the sum of 15 and 27",
+        "reasoning_steps": [
+          {
+            "step": 1,
+            "explanation": "Identify the numbers to add: 15 and 27"
+          },
+          {
+            "step": 2,
+            "explanation": "Add the units: 5 + 7 = 12, carry 1"
+          },
+          {
+            "step": 3,
+            "explanation": "Add the tens: 1 + 2 + 1 = 4"
+          }
+        ],
+        "solution": "42",
+        "confidence": 1.0
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:15:38.480678",
+      "record_id": "baseline_reasoning_6",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 9.151999999999999e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 104,
+      "metadata": null
+    },
+    {
+      "task_type": "reasoning",
+      "approach": "dspy",
+      "input_data": {
+        "problem": "Calculate 38 + 45"
+      },
+      "output_data": {
+        "problem": "Calculate the sum of 15 and 27",
+        "reasoning_steps": [
+          {
+            "step": 1,
+            "explanation": "Identify the numbers to add: 15 and 27"
+          },
+          {
+            "step": 2,
+            "explanation": "Add the units: 5 + 7 = 12, carry 1"
+          },
+          {
+            "step": 3,
+            "explanation": "Add the tens: 1 + 2 + 1 = 4"
+          }
+        ],
+        "solution": "42",
+        "confidence": 1.0
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:15:39.982011",
+      "record_id": "dspy_reasoning_6",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 7.392e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 84,
+      "metadata": null
+    },
+    {
+      "task_type": "reasoning",
+      "approach": "baseline",
+      "input_data": {
+        "problem": "Calculate 123 + 456"
+      },
+      "output_data": {
+        "problem": "Calculate the sum of 15 and 27",
+        "reasoning_steps": [
+          {
+            "step": 1,
+            "explanation": "Identify the numbers to add: 15 and 27"
+          },
+          {
+            "step": 2,
+            "explanation": "Add the units: 5 + 7 = 12, carry 1"
+          },
+          {
+            "step": 3,
+            "explanation": "Add the tens: 1 + 2 + 1 = 4"
+          }
+        ],
+        "solution": "42",
+        "confidence": 1.0
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:15:41.483826",
+      "record_id": "baseline_reasoning_7",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 9.151999999999999e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 104,
+      "metadata": null
+    },
+    {
+      "task_type": "reasoning",
+      "approach": "dspy",
+      "input_data": {
+        "problem": "Calculate 123 + 456"
+      },
+      "output_data": {
+        "problem": "Calculate the sum of 15 and 27",
+        "reasoning_steps": [
+          {
+            "step": 1,
+            "explanation": "Identify the numbers to add: 15 and 27"
+          },
+          {
+            "step": 2,
+            "explanation": "Add the units: 5 + 7 = 12, carry 1"
+          },
+          {
+            "step": 3,
+            "explanation": "Add the tens: 1 + 2 + 1 = 4"
+          }
+        ],
+        "solution": "42",
+        "confidence": 1.0
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:15:42.985402",
+      "record_id": "dspy_reasoning_7",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 7.392e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 84,
+      "metadata": null
+    },
+    {
+      "task_type": "reasoning",
+      "approach": "baseline",
+      "input_data": {
+        "problem": "Calculate 999 + 1"
+      },
+      "output_data": {
+        "problem": "Calculate the sum of 15 and 27",
+        "reasoning_steps": [
+          {
+            "step": 1,
+            "explanation": "Identify the numbers to add: 15 and 27"
+          },
+          {
+            "step": 2,
+            "explanation": "Add the units: 5 + 7 = 12, carry 1"
+          },
+          {
+            "step": 3,
+            "explanation": "Add the tens: 1 + 2 + 1 = 4"
+          }
+        ],
+        "solution": "42",
+        "confidence": 1.0
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:15:44.486997",
+      "record_id": "baseline_reasoning_8",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 9.151999999999999e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 104,
+      "metadata": null
+    },
+    {
+      "task_type": "reasoning",
+      "approach": "dspy",
+      "input_data": {
+        "problem": "Calculate 999 + 1"
+      },
+      "output_data": {
+        "problem": "Calculate the sum of 15 and 27",
+        "reasoning_steps": [
+          {
+            "step": 1,
+            "explanation": "Identify the numbers to add: 15 and 27"
+          },
+          {
+            "step": 2,
+            "explanation": "Add the units: 5 + 7 = 12, carry 1"
+          },
+          {
+            "step": 3,
+            "explanation": "Add the tens: 1 + 2 + 1 = 4"
+          }
+        ],
+        "solution": "42",
+        "confidence": 1.0
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:15:45.988827",
+      "record_id": "dspy_reasoning_8",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 7.392e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 84,
+      "metadata": null
+    },
+    {
+      "task_type": "reasoning",
+      "approach": "baseline",
+      "input_data": {
+        "problem": "Calculate 50 + 50"
+      },
+      "output_data": {
+        "problem": "Calculate the sum of 15 and 27",
+        "reasoning_steps": [
+          {
+            "step": 1,
+            "explanation": "Identify the numbers to add: 15 and 27"
+          },
+          {
+            "step": 2,
+            "explanation": "Add the units: 5 + 7 = 12, carry 1"
+          },
+          {
+            "step": 3,
+            "explanation": "Add the tens: 1 + 2 + 1 = 4"
+          }
+        ],
+        "solution": "42",
+        "confidence": 1.0
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:15:47.490452",
+      "record_id": "baseline_reasoning_9",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 9.151999999999999e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 104,
+      "metadata": null
+    },
+    {
+      "task_type": "reasoning",
+      "approach": "dspy",
+      "input_data": {
+        "problem": "Calculate 50 + 50"
+      },
+      "output_data": {
+        "problem": "Calculate the sum of 15 and 27",
+        "reasoning_steps": [
+          {
+            "step": 1,
+            "explanation": "Identify the numbers to add: 15 and 27"
+          },
+          {
+            "step": 2,
+            "explanation": "Add the units: 5 + 7 = 12, carry 1"
+          },
+          {
+            "step": 3,
+            "explanation": "Add the tens: 1 + 2 + 1 = 4"
+          }
+        ],
+        "solution": "42",
+        "confidence": 1.0
+      },
+      "metrics": {
+        "validation_score": 0.97,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "timestamp": "2025-09-15T12:15:48.991975",
+      "record_id": "dspy_reasoning_9",
+      "model": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "validation_score": 0.97,
+      "cost_usd": 7.392e-05,
+      "latency_ms": 1500.0,
+      "tokens_used": 84,
+      "metadata": null
+    },
+    {
+      "task_type": "instruction",
+      "approach": "baseline",
+      "input_data": {
+        "task_type": "coding"
+      },
+      "output_data": {
+        "task_type": "coding",
+        "instruction": "Write a function that reverses a string",
+        "input": "hello",
+        "output": "olleh",
+        "metadata": {
+          "difficulty": "beginner",
+          "category": "string manipulation"
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:15:49.993661",
+      "record_id": "baseline_instruction_0",
+      "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      "validation_score": 1.0,
+      "cost_usd": 3.72e-05,
+      "latency_ms": 1000.0,
+      "tokens_used": 62,
+      "metadata": null
+    },
+    {
+      "task_type": "instruction",
+      "approach": "dspy",
+      "input_data": {
+        "task_type": "coding"
+      },
+      "output_data": {
+        "task_type": "coding",
+        "instruction": "Write a function that reverses a string",
+        "input": "hello",
+        "output": "olleh",
+        "metadata": {
+          "difficulty": "beginner",
+          "category": "string manipulation"
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:15:50.995318",
+      "record_id": "dspy_instruction_0",
+      "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      "validation_score": 1.0,
+      "cost_usd": 2.4599999999999998e-05,
+      "latency_ms": 1000.0,
+      "tokens_used": 41,
+      "metadata": null
+    },
+    {
+      "task_type": "instruction",
+      "approach": "baseline",
+      "input_data": {
+        "task_type": "writing"
+      },
+      "output_data": {
+        "task_type": "coding",
+        "instruction": "Write a function that reverses a string",
+        "input": "hello",
+        "output": "olleh",
+        "metadata": {
+          "difficulty": "beginner",
+          "category": "string manipulation"
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:15:51.997008",
+      "record_id": "baseline_instruction_1",
+      "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      "validation_score": 1.0,
+      "cost_usd": 3.72e-05,
+      "latency_ms": 1000.0,
+      "tokens_used": 62,
+      "metadata": null
+    },
+    {
+      "task_type": "instruction",
+      "approach": "dspy",
+      "input_data": {
+        "task_type": "writing"
+      },
+      "output_data": {
+        "task_type": "coding",
+        "instruction": "Write a function that reverses a string",
+        "input": "hello",
+        "output": "olleh",
+        "metadata": {
+          "difficulty": "beginner",
+          "category": "string manipulation"
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:15:52.998468",
+      "record_id": "dspy_instruction_1",
+      "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      "validation_score": 1.0,
+      "cost_usd": 2.4599999999999998e-05,
+      "latency_ms": 1000.0,
+      "tokens_used": 41,
+      "metadata": null
+    },
+    {
+      "task_type": "instruction",
+      "approach": "baseline",
+      "input_data": {
+        "task_type": "analysis"
+      },
+      "output_data": {
+        "task_type": "coding",
+        "instruction": "Write a function that reverses a string",
+        "input": "hello",
+        "output": "olleh",
+        "metadata": {
+          "difficulty": "beginner",
+          "category": "string manipulation"
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:15:54.000134",
+      "record_id": "baseline_instruction_2",
+      "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      "validation_score": 1.0,
+      "cost_usd": 3.72e-05,
+      "latency_ms": 1000.0,
+      "tokens_used": 62,
+      "metadata": null
+    },
+    {
+      "task_type": "instruction",
+      "approach": "dspy",
+      "input_data": {
+        "task_type": "analysis"
+      },
+      "output_data": {
+        "task_type": "coding",
+        "instruction": "Write a function that reverses a string",
+        "input": "hello",
+        "output": "olleh",
+        "metadata": {
+          "difficulty": "beginner",
+          "category": "string manipulation"
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:15:55.001392",
+      "record_id": "dspy_instruction_2",
+      "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      "validation_score": 1.0,
+      "cost_usd": 2.4599999999999998e-05,
+      "latency_ms": 1000.0,
+      "tokens_used": 41,
+      "metadata": null
+    },
+    {
+      "task_type": "instruction",
+      "approach": "baseline",
+      "input_data": {
+        "task_type": "translation"
+      },
+      "output_data": {
+        "task_type": "coding",
+        "instruction": "Write a function that reverses a string",
+        "input": "hello",
+        "output": "olleh",
+        "metadata": {
+          "difficulty": "beginner",
+          "category": "string manipulation"
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:15:56.001923",
+      "record_id": "baseline_instruction_3",
+      "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      "validation_score": 1.0,
+      "cost_usd": 3.72e-05,
+      "latency_ms": 1000.0,
+      "tokens_used": 62,
+      "metadata": null
+    },
+    {
+      "task_type": "instruction",
+      "approach": "dspy",
+      "input_data": {
+        "task_type": "translation"
+      },
+      "output_data": {
+        "task_type": "coding",
+        "instruction": "Write a function that reverses a string",
+        "input": "hello",
+        "output": "olleh",
+        "metadata": {
+          "difficulty": "beginner",
+          "category": "string manipulation"
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:15:57.003368",
+      "record_id": "dspy_instruction_3",
+      "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      "validation_score": 1.0,
+      "cost_usd": 2.4599999999999998e-05,
+      "latency_ms": 1000.0,
+      "tokens_used": 41,
+      "metadata": null
+    },
+    {
+      "task_type": "instruction",
+      "approach": "baseline",
+      "input_data": {
+        "task_type": "summarization"
+      },
+      "output_data": {
+        "task_type": "coding",
+        "instruction": "Write a function that reverses a string",
+        "input": "hello",
+        "output": "olleh",
+        "metadata": {
+          "difficulty": "beginner",
+          "category": "string manipulation"
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:15:58.005025",
+      "record_id": "baseline_instruction_4",
+      "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      "validation_score": 1.0,
+      "cost_usd": 3.72e-05,
+      "latency_ms": 1000.0,
+      "tokens_used": 62,
+      "metadata": null
+    },
+    {
+      "task_type": "instruction",
+      "approach": "dspy",
+      "input_data": {
+        "task_type": "summarization"
+      },
+      "output_data": {
+        "task_type": "coding",
+        "instruction": "Write a function that reverses a string",
+        "input": "hello",
+        "output": "olleh",
+        "metadata": {
+          "difficulty": "beginner",
+          "category": "string manipulation"
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:15:59.006709",
+      "record_id": "dspy_instruction_4",
+      "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      "validation_score": 1.0,
+      "cost_usd": 2.4599999999999998e-05,
+      "latency_ms": 1000.0,
+      "tokens_used": 41,
+      "metadata": null
+    },
+    {
+      "task_type": "instruction",
+      "approach": "baseline",
+      "input_data": {
+        "task_type": "coding"
+      },
+      "output_data": {
+        "task_type": "coding",
+        "instruction": "Write a function that reverses a string",
+        "input": "hello",
+        "output": "olleh",
+        "metadata": {
+          "difficulty": "beginner",
+          "category": "string manipulation"
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:00.008374",
+      "record_id": "baseline_instruction_5",
+      "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      "validation_score": 1.0,
+      "cost_usd": 3.72e-05,
+      "latency_ms": 1000.0,
+      "tokens_used": 62,
+      "metadata": null
+    },
+    {
+      "task_type": "instruction",
+      "approach": "dspy",
+      "input_data": {
+        "task_type": "coding"
+      },
+      "output_data": {
+        "task_type": "coding",
+        "instruction": "Write a function that reverses a string",
+        "input": "hello",
+        "output": "olleh",
+        "metadata": {
+          "difficulty": "beginner",
+          "category": "string manipulation"
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:01.009887",
+      "record_id": "dspy_instruction_5",
+      "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      "validation_score": 1.0,
+      "cost_usd": 2.4599999999999998e-05,
+      "latency_ms": 1000.0,
+      "tokens_used": 41,
+      "metadata": null
+    },
+    {
+      "task_type": "instruction",
+      "approach": "baseline",
+      "input_data": {
+        "task_type": "writing"
+      },
+      "output_data": {
+        "task_type": "coding",
+        "instruction": "Write a function that reverses a string",
+        "input": "hello",
+        "output": "olleh",
+        "metadata": {
+          "difficulty": "beginner",
+          "category": "string manipulation"
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:02.011574",
+      "record_id": "baseline_instruction_6",
+      "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      "validation_score": 1.0,
+      "cost_usd": 3.72e-05,
+      "latency_ms": 1000.0,
+      "tokens_used": 62,
+      "metadata": null
+    },
+    {
+      "task_type": "instruction",
+      "approach": "dspy",
+      "input_data": {
+        "task_type": "writing"
+      },
+      "output_data": {
+        "task_type": "coding",
+        "instruction": "Write a function that reverses a string",
+        "input": "hello",
+        "output": "olleh",
+        "metadata": {
+          "difficulty": "beginner",
+          "category": "string manipulation"
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:03.013302",
+      "record_id": "dspy_instruction_6",
+      "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      "validation_score": 1.0,
+      "cost_usd": 2.4599999999999998e-05,
+      "latency_ms": 1000.0,
+      "tokens_used": 41,
+      "metadata": null
+    },
+    {
+      "task_type": "instruction",
+      "approach": "baseline",
+      "input_data": {
+        "task_type": "analysis"
+      },
+      "output_data": {
+        "task_type": "coding",
+        "instruction": "Write a function that reverses a string",
+        "input": "hello",
+        "output": "olleh",
+        "metadata": {
+          "difficulty": "beginner",
+          "category": "string manipulation"
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:04.014881",
+      "record_id": "baseline_instruction_7",
+      "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      "validation_score": 1.0,
+      "cost_usd": 3.72e-05,
+      "latency_ms": 1000.0,
+      "tokens_used": 62,
+      "metadata": null
+    },
+    {
+      "task_type": "instruction",
+      "approach": "dspy",
+      "input_data": {
+        "task_type": "analysis"
+      },
+      "output_data": {
+        "task_type": "coding",
+        "instruction": "Write a function that reverses a string",
+        "input": "hello",
+        "output": "olleh",
+        "metadata": {
+          "difficulty": "beginner",
+          "category": "string manipulation"
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:05.016216",
+      "record_id": "dspy_instruction_7",
+      "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      "validation_score": 1.0,
+      "cost_usd": 2.4599999999999998e-05,
+      "latency_ms": 1000.0,
+      "tokens_used": 41,
+      "metadata": null
+    },
+    {
+      "task_type": "instruction",
+      "approach": "baseline",
+      "input_data": {
+        "task_type": "translation"
+      },
+      "output_data": {
+        "task_type": "coding",
+        "instruction": "Write a function that reverses a string",
+        "input": "hello",
+        "output": "olleh",
+        "metadata": {
+          "difficulty": "beginner",
+          "category": "string manipulation"
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:06.017662",
+      "record_id": "baseline_instruction_8",
+      "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      "validation_score": 1.0,
+      "cost_usd": 3.72e-05,
+      "latency_ms": 1000.0,
+      "tokens_used": 62,
+      "metadata": null
+    },
+    {
+      "task_type": "instruction",
+      "approach": "dspy",
+      "input_data": {
+        "task_type": "translation"
+      },
+      "output_data": {
+        "task_type": "coding",
+        "instruction": "Write a function that reverses a string",
+        "input": "hello",
+        "output": "olleh",
+        "metadata": {
+          "difficulty": "beginner",
+          "category": "string manipulation"
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:07.018438",
+      "record_id": "dspy_instruction_8",
+      "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      "validation_score": 1.0,
+      "cost_usd": 2.4599999999999998e-05,
+      "latency_ms": 1000.0,
+      "tokens_used": 41,
+      "metadata": null
+    },
+    {
+      "task_type": "instruction",
+      "approach": "baseline",
+      "input_data": {
+        "task_type": "summarization"
+      },
+      "output_data": {
+        "task_type": "coding",
+        "instruction": "Write a function that reverses a string",
+        "input": "hello",
+        "output": "olleh",
+        "metadata": {
+          "difficulty": "beginner",
+          "category": "string manipulation"
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:08.019841",
+      "record_id": "baseline_instruction_9",
+      "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      "validation_score": 1.0,
+      "cost_usd": 3.72e-05,
+      "latency_ms": 1000.0,
+      "tokens_used": 62,
+      "metadata": null
+    },
+    {
+      "task_type": "instruction",
+      "approach": "dspy",
+      "input_data": {
+        "task_type": "summarization"
+      },
+      "output_data": {
+        "task_type": "coding",
+        "instruction": "Write a function that reverses a string",
+        "input": "hello",
+        "output": "olleh",
+        "metadata": {
+          "difficulty": "beginner",
+          "category": "string manipulation"
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:09.021267",
+      "record_id": "dspy_instruction_9",
+      "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      "validation_score": 1.0,
+      "cost_usd": 2.4599999999999998e-05,
+      "latency_ms": 1000.0,
+      "tokens_used": 41,
+      "metadata": null
+    },
+    {
+      "task_type": "conversation",
+      "approach": "baseline",
+      "input_data": {
+        "topic": "weather"
+      },
+      "output_data": {
+        "context": "Discussion about weather",
+        "dialogue": [
+          {
+            "speaker": "User",
+            "message": "How's the weather today?"
+          },
+          {
+            "speaker": "Assistant",
+            "message": "It's sunny and warm!"
+          }
+        ],
+        "consistency_check": {
+          "is_consistent": true,
+          "explanation": "The dialogue flows naturally with appropriate responses."
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:09.523031",
+      "record_id": "baseline_conversation_0",
+      "model": "meta-llama/Llama-3.2-11B-Vision-Instruct",
+      "validation_score": 1.0,
+      "cost_usd": 1.332e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 74,
+      "metadata": null
+    },
+    {
+      "task_type": "conversation",
+      "approach": "dspy",
+      "input_data": {
+        "topic": "weather"
+      },
+      "output_data": {
+        "context": "Discussion about weather",
+        "dialogue": [
+          {
+            "speaker": "User",
+            "message": "How's the weather today?"
+          },
+          {
+            "speaker": "Assistant",
+            "message": "It's sunny and warm!"
+          }
+        ],
+        "consistency_check": {
+          "is_consistent": true,
+          "explanation": "The dialogue flows naturally with appropriate responses."
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:10.024465",
+      "record_id": "dspy_conversation_0",
+      "model": "meta-llama/Llama-3.2-11B-Vision-Instruct",
+      "validation_score": 1.0,
+      "cost_usd": 9.72e-06,
+      "latency_ms": 500.0,
+      "tokens_used": 54,
+      "metadata": null
+    },
+    {
+      "task_type": "conversation",
+      "approach": "baseline",
+      "input_data": {
+        "topic": "technology"
+      },
+      "output_data": {
+        "context": "Discussion about weather",
+        "dialogue": [
+          {
+            "speaker": "User",
+            "message": "How's the weather today?"
+          },
+          {
+            "speaker": "Assistant",
+            "message": "It's sunny and warm!"
+          }
+        ],
+        "consistency_check": {
+          "is_consistent": true,
+          "explanation": "The dialogue flows naturally with appropriate responses."
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:10.526223",
+      "record_id": "baseline_conversation_1",
+      "model": "meta-llama/Llama-3.2-11B-Vision-Instruct",
+      "validation_score": 1.0,
+      "cost_usd": 1.332e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 74,
+      "metadata": null
+    },
+    {
+      "task_type": "conversation",
+      "approach": "dspy",
+      "input_data": {
+        "topic": "technology"
+      },
+      "output_data": {
+        "context": "Discussion about weather",
+        "dialogue": [
+          {
+            "speaker": "User",
+            "message": "How's the weather today?"
+          },
+          {
+            "speaker": "Assistant",
+            "message": "It's sunny and warm!"
+          }
+        ],
+        "consistency_check": {
+          "is_consistent": true,
+          "explanation": "The dialogue flows naturally with appropriate responses."
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:11.027661",
+      "record_id": "dspy_conversation_1",
+      "model": "meta-llama/Llama-3.2-11B-Vision-Instruct",
+      "validation_score": 1.0,
+      "cost_usd": 9.72e-06,
+      "latency_ms": 500.0,
+      "tokens_used": 54,
+      "metadata": null
+    },
+    {
+      "task_type": "conversation",
+      "approach": "baseline",
+      "input_data": {
+        "topic": "travel"
+      },
+      "output_data": {
+        "context": "Discussion about weather",
+        "dialogue": [
+          {
+            "speaker": "User",
+            "message": "How's the weather today?"
+          },
+          {
+            "speaker": "Assistant",
+            "message": "It's sunny and warm!"
+          }
+        ],
+        "consistency_check": {
+          "is_consistent": true,
+          "explanation": "The dialogue flows naturally with appropriate responses."
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:11.528980",
+      "record_id": "baseline_conversation_2",
+      "model": "meta-llama/Llama-3.2-11B-Vision-Instruct",
+      "validation_score": 1.0,
+      "cost_usd": 1.332e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 74,
+      "metadata": null
+    },
+    {
+      "task_type": "conversation",
+      "approach": "dspy",
+      "input_data": {
+        "topic": "travel"
+      },
+      "output_data": {
+        "context": "Discussion about weather",
+        "dialogue": [
+          {
+            "speaker": "User",
+            "message": "How's the weather today?"
+          },
+          {
+            "speaker": "Assistant",
+            "message": "It's sunny and warm!"
+          }
+        ],
+        "consistency_check": {
+          "is_consistent": true,
+          "explanation": "The dialogue flows naturally with appropriate responses."
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:12.029372",
+      "record_id": "dspy_conversation_2",
+      "model": "meta-llama/Llama-3.2-11B-Vision-Instruct",
+      "validation_score": 1.0,
+      "cost_usd": 9.72e-06,
+      "latency_ms": 500.0,
+      "tokens_used": 54,
+      "metadata": null
+    },
+    {
+      "task_type": "conversation",
+      "approach": "baseline",
+      "input_data": {
+        "topic": "food"
+      },
+      "output_data": {
+        "context": "Discussion about weather",
+        "dialogue": [
+          {
+            "speaker": "User",
+            "message": "How's the weather today?"
+          },
+          {
+            "speaker": "Assistant",
+            "message": "It's sunny and warm!"
+          }
+        ],
+        "consistency_check": {
+          "is_consistent": true,
+          "explanation": "The dialogue flows naturally with appropriate responses."
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:12.530682",
+      "record_id": "baseline_conversation_3",
+      "model": "meta-llama/Llama-3.2-11B-Vision-Instruct",
+      "validation_score": 1.0,
+      "cost_usd": 1.332e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 74,
+      "metadata": null
+    },
+    {
+      "task_type": "conversation",
+      "approach": "dspy",
+      "input_data": {
+        "topic": "food"
+      },
+      "output_data": {
+        "context": "Discussion about weather",
+        "dialogue": [
+          {
+            "speaker": "User",
+            "message": "How's the weather today?"
+          },
+          {
+            "speaker": "Assistant",
+            "message": "It's sunny and warm!"
+          }
+        ],
+        "consistency_check": {
+          "is_consistent": true,
+          "explanation": "The dialogue flows naturally with appropriate responses."
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:13.032475",
+      "record_id": "dspy_conversation_3",
+      "model": "meta-llama/Llama-3.2-11B-Vision-Instruct",
+      "validation_score": 1.0,
+      "cost_usd": 9.72e-06,
+      "latency_ms": 500.0,
+      "tokens_used": 54,
+      "metadata": null
+    },
+    {
+      "task_type": "conversation",
+      "approach": "baseline",
+      "input_data": {
+        "topic": "sports"
+      },
+      "output_data": {
+        "context": "Discussion about weather",
+        "dialogue": [
+          {
+            "speaker": "User",
+            "message": "How's the weather today?"
+          },
+          {
+            "speaker": "Assistant",
+            "message": "It's sunny and warm!"
+          }
+        ],
+        "consistency_check": {
+          "is_consistent": true,
+          "explanation": "The dialogue flows naturally with appropriate responses."
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:13.538109",
+      "record_id": "baseline_conversation_4",
+      "model": "meta-llama/Llama-3.2-11B-Vision-Instruct",
+      "validation_score": 1.0,
+      "cost_usd": 1.332e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 74,
+      "metadata": null
+    },
+    {
+      "task_type": "conversation",
+      "approach": "dspy",
+      "input_data": {
+        "topic": "sports"
+      },
+      "output_data": {
+        "context": "Discussion about weather",
+        "dialogue": [
+          {
+            "speaker": "User",
+            "message": "How's the weather today?"
+          },
+          {
+            "speaker": "Assistant",
+            "message": "It's sunny and warm!"
+          }
+        ],
+        "consistency_check": {
+          "is_consistent": true,
+          "explanation": "The dialogue flows naturally with appropriate responses."
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:14.040135",
+      "record_id": "dspy_conversation_4",
+      "model": "meta-llama/Llama-3.2-11B-Vision-Instruct",
+      "validation_score": 1.0,
+      "cost_usd": 9.72e-06,
+      "latency_ms": 500.0,
+      "tokens_used": 54,
+      "metadata": null
+    },
+    {
+      "task_type": "conversation",
+      "approach": "baseline",
+      "input_data": {
+        "topic": "weather"
+      },
+      "output_data": {
+        "context": "Discussion about weather",
+        "dialogue": [
+          {
+            "speaker": "User",
+            "message": "How's the weather today?"
+          },
+          {
+            "speaker": "Assistant",
+            "message": "It's sunny and warm!"
+          }
+        ],
+        "consistency_check": {
+          "is_consistent": true,
+          "explanation": "The dialogue flows naturally with appropriate responses."
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:14.541580",
+      "record_id": "baseline_conversation_5",
+      "model": "meta-llama/Llama-3.2-11B-Vision-Instruct",
+      "validation_score": 1.0,
+      "cost_usd": 1.332e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 74,
+      "metadata": null
+    },
+    {
+      "task_type": "conversation",
+      "approach": "dspy",
+      "input_data": {
+        "topic": "weather"
+      },
+      "output_data": {
+        "context": "Discussion about weather",
+        "dialogue": [
+          {
+            "speaker": "User",
+            "message": "How's the weather today?"
+          },
+          {
+            "speaker": "Assistant",
+            "message": "It's sunny and warm!"
+          }
+        ],
+        "consistency_check": {
+          "is_consistent": true,
+          "explanation": "The dialogue flows naturally with appropriate responses."
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:15.043078",
+      "record_id": "dspy_conversation_5",
+      "model": "meta-llama/Llama-3.2-11B-Vision-Instruct",
+      "validation_score": 1.0,
+      "cost_usd": 9.72e-06,
+      "latency_ms": 500.0,
+      "tokens_used": 54,
+      "metadata": null
+    },
+    {
+      "task_type": "conversation",
+      "approach": "baseline",
+      "input_data": {
+        "topic": "technology"
+      },
+      "output_data": {
+        "context": "Discussion about weather",
+        "dialogue": [
+          {
+            "speaker": "User",
+            "message": "How's the weather today?"
+          },
+          {
+            "speaker": "Assistant",
+            "message": "It's sunny and warm!"
+          }
+        ],
+        "consistency_check": {
+          "is_consistent": true,
+          "explanation": "The dialogue flows naturally with appropriate responses."
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:15.544622",
+      "record_id": "baseline_conversation_6",
+      "model": "meta-llama/Llama-3.2-11B-Vision-Instruct",
+      "validation_score": 1.0,
+      "cost_usd": 1.332e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 74,
+      "metadata": null
+    },
+    {
+      "task_type": "conversation",
+      "approach": "dspy",
+      "input_data": {
+        "topic": "technology"
+      },
+      "output_data": {
+        "context": "Discussion about weather",
+        "dialogue": [
+          {
+            "speaker": "User",
+            "message": "How's the weather today?"
+          },
+          {
+            "speaker": "Assistant",
+            "message": "It's sunny and warm!"
+          }
+        ],
+        "consistency_check": {
+          "is_consistent": true,
+          "explanation": "The dialogue flows naturally with appropriate responses."
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:16.046370",
+      "record_id": "dspy_conversation_6",
+      "model": "meta-llama/Llama-3.2-11B-Vision-Instruct",
+      "validation_score": 1.0,
+      "cost_usd": 9.72e-06,
+      "latency_ms": 500.0,
+      "tokens_used": 54,
+      "metadata": null
+    },
+    {
+      "task_type": "conversation",
+      "approach": "baseline",
+      "input_data": {
+        "topic": "travel"
+      },
+      "output_data": {
+        "context": "Discussion about weather",
+        "dialogue": [
+          {
+            "speaker": "User",
+            "message": "How's the weather today?"
+          },
+          {
+            "speaker": "Assistant",
+            "message": "It's sunny and warm!"
+          }
+        ],
+        "consistency_check": {
+          "is_consistent": true,
+          "explanation": "The dialogue flows naturally with appropriate responses."
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:16.547860",
+      "record_id": "baseline_conversation_7",
+      "model": "meta-llama/Llama-3.2-11B-Vision-Instruct",
+      "validation_score": 1.0,
+      "cost_usd": 1.332e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 74,
+      "metadata": null
+    },
+    {
+      "task_type": "conversation",
+      "approach": "dspy",
+      "input_data": {
+        "topic": "travel"
+      },
+      "output_data": {
+        "context": "Discussion about weather",
+        "dialogue": [
+          {
+            "speaker": "User",
+            "message": "How's the weather today?"
+          },
+          {
+            "speaker": "Assistant",
+            "message": "It's sunny and warm!"
+          }
+        ],
+        "consistency_check": {
+          "is_consistent": true,
+          "explanation": "The dialogue flows naturally with appropriate responses."
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:17.049289",
+      "record_id": "dspy_conversation_7",
+      "model": "meta-llama/Llama-3.2-11B-Vision-Instruct",
+      "validation_score": 1.0,
+      "cost_usd": 9.72e-06,
+      "latency_ms": 500.0,
+      "tokens_used": 54,
+      "metadata": null
+    },
+    {
+      "task_type": "conversation",
+      "approach": "baseline",
+      "input_data": {
+        "topic": "food"
+      },
+      "output_data": {
+        "context": "Discussion about weather",
+        "dialogue": [
+          {
+            "speaker": "User",
+            "message": "How's the weather today?"
+          },
+          {
+            "speaker": "Assistant",
+            "message": "It's sunny and warm!"
+          }
+        ],
+        "consistency_check": {
+          "is_consistent": true,
+          "explanation": "The dialogue flows naturally with appropriate responses."
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:17.550735",
+      "record_id": "baseline_conversation_8",
+      "model": "meta-llama/Llama-3.2-11B-Vision-Instruct",
+      "validation_score": 1.0,
+      "cost_usd": 1.332e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 74,
+      "metadata": null
+    },
+    {
+      "task_type": "conversation",
+      "approach": "dspy",
+      "input_data": {
+        "topic": "food"
+      },
+      "output_data": {
+        "context": "Discussion about weather",
+        "dialogue": [
+          {
+            "speaker": "User",
+            "message": "How's the weather today?"
+          },
+          {
+            "speaker": "Assistant",
+            "message": "It's sunny and warm!"
+          }
+        ],
+        "consistency_check": {
+          "is_consistent": true,
+          "explanation": "The dialogue flows naturally with appropriate responses."
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:18.052201",
+      "record_id": "dspy_conversation_8",
+      "model": "meta-llama/Llama-3.2-11B-Vision-Instruct",
+      "validation_score": 1.0,
+      "cost_usd": 9.72e-06,
+      "latency_ms": 500.0,
+      "tokens_used": 54,
+      "metadata": null
+    },
+    {
+      "task_type": "conversation",
+      "approach": "baseline",
+      "input_data": {
+        "topic": "sports"
+      },
+      "output_data": {
+        "context": "Discussion about weather",
+        "dialogue": [
+          {
+            "speaker": "User",
+            "message": "How's the weather today?"
+          },
+          {
+            "speaker": "Assistant",
+            "message": "It's sunny and warm!"
+          }
+        ],
+        "consistency_check": {
+          "is_consistent": true,
+          "explanation": "The dialogue flows naturally with appropriate responses."
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:18.553489",
+      "record_id": "baseline_conversation_9",
+      "model": "meta-llama/Llama-3.2-11B-Vision-Instruct",
+      "validation_score": 1.0,
+      "cost_usd": 1.332e-05,
+      "latency_ms": 500.0,
+      "tokens_used": 74,
+      "metadata": null
+    },
+    {
+      "task_type": "conversation",
+      "approach": "dspy",
+      "input_data": {
+        "topic": "sports"
+      },
+      "output_data": {
+        "context": "Discussion about weather",
+        "dialogue": [
+          {
+            "speaker": "User",
+            "message": "How's the weather today?"
+          },
+          {
+            "speaker": "Assistant",
+            "message": "It's sunny and warm!"
+          }
+        ],
+        "consistency_check": {
+          "is_consistent": true,
+          "explanation": "The dialogue flows naturally with appropriate responses."
+        }
+      },
+      "metrics": {
+        "validation_score": 1.0,
+        "is_valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      "timestamp": "2025-09-15T12:16:19.055225",
+      "record_id": "dspy_conversation_9",
+      "model": "meta-llama/Llama-3.2-11B-Vision-Instruct",
+      "validation_score": 1.0,
+      "cost_usd": 9.72e-06,
+      "latency_ms": 500.0,
+      "tokens_used": 54,
+      "metadata": null
+    }
+  ]
+}

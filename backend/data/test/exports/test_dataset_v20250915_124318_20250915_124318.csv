@@ -1,0 +1,4 @@
+record_id,task_type,approach,input,output,validation_score,cost_usd,latency_ms,tokens_used,model,timestamp,metric_validation_score
+1a590520-8c16-4606-838e-f43f85bdf5cd,qa_simple,dspy,"{""context"": ""Context 0""}","{""question"": ""Question 0"", ""answer"": ""Answer 0""}",,,,,,2025-09-15T12:43:18.697637,0.95
+c86cb0e0-b771-40d0-9807-e6f17977135c,qa_simple,dspy,"{""context"": ""Context 1""}","{""question"": ""Question 1"", ""answer"": ""Answer 1""}",,,,,,2025-09-15T12:43:18.697647,0.95
+b39a2606-5a2e-420f-9bcb-ca5ce2f3c414,qa_simple,dspy,"{""context"": ""Context 2""}","{""question"": ""Question 2"", ""answer"": ""Answer 2""}",,,,,,2025-09-15T12:43:18.697652,0.95

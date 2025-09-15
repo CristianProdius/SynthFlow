@@ -1,0 +1,90 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Data files (keep structure, ignore content)
+backend/data/outputs/*.jsonl
+backend/data/outputs/*.json
+backend/data/train/*.json
+backend/data/dev/*.json
+backend/data/seed/*.json
+
+# Cache
+.cache/
+*.cache
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node (for frontend)
+node_modules/
+.next/
+out/
+.npm
+.yarn
+
+# Checkpoints
+checkpoints/
+*.ckpt
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Project-specific files (not for public repo)
+CLAUDE.md
+DAY*_PROMPTS.md
+*_PROMPTS.md

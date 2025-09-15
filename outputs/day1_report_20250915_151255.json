@@ -1,0 +1,95 @@
+{
+  "baseline": {
+    "qa_complex": {
+      "task_type": "qa_complex",
+      "method": "baseline",
+      "examples_generated": 2,
+      "average_validation_score": 0.97,
+      "total_cost": 0.00020303999999999998,
+      "total_tokens": 1128,
+      "cost_per_example": 0.00010151999999999999,
+      "results": [
+        {
+          "example_id": 0,
+          "output": {
+            "context": "Context 0: Python is a versatile programming language.",
+            "questions": [
+              {
+                "question": "What is Python?",
+                "answer": "Python is a versatile programming language."
+              },
+              {
+                "question": "What makes Python useful?",
+                "answer": "Python's versatility makes it useful."
+              },
+              {
+                "question": "Can Python be used in various contexts?",
+                "answer": "Yes, Python is a versatile programming language."
+              },
+              {
+                "question": "What sets Python apart from other programming languages?",
+                "answer": "The context does not specify, but implies that Python's versatility is a key characteristic."
+              },
+              {
+                "question": "Is Python a single or multi-purpose language?",
+                "answer": "Python is a versatile programming language, implying multi-purpose."
+              }
+            ],
+            "relevance_scores": [
+              1.0,
+              0.95,
+              0.85,
+              0.8,
+              0.9
+            ]
+          },
+          "validation_score": 0.97,
+          "cost": 9.81e-05,
+          "tokens": 545
+        },
+        {
+          "example_id": 1,
+          "output": {
+            "context": "Context 1: Python is a versatile programming language.",
+            "questions": [
+              {
+                "question": "Is Python a versatile programming language?",
+                "answer": "Yes, Python is a versatile programming language."
+              },
+              {
+                "question": "What is a key characteristic of Python?",
+                "answer": "A key characteristic of Python is its versatility."
+              },
+              {
+                "question": "How might the versatility of Python be beneficial in programming?",
+                "answer": "The versatility of Python allows it to be applied in a wide range of programming tasks."
+              },
+              {
+                "question": "What implications does the description of Python have for its usage in the field of programming?",
+                "answer": "The description of Python as a 'versatile programming language' implies that it can be used in various programming contexts."
+              },
+              {
+                "question": "How does the versatility of Python differ from that of other programming languages?",
+                "answer": "This information is not provided in the context."
+              }
+            ],
+            "relevance_scores": [
+              1.0,
+              0.98,
+              0.95,
+              0.92,
+              0.1
+            ]
+          },
+          "validation_score": 0.97,
+          "cost": 0.00010494,
+          "tokens": 583
+        }
+      ]
+    }
+  },
+  "dspy": {},
+  "optimized": {},
+  "comparison": {},
+  "metrics": {}
+}

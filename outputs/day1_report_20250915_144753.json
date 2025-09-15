@@ -1,0 +1,858 @@
+{
+  "baseline": {
+    "sentiment": {
+      "task_type": "sentiment",
+      "method": "baseline",
+      "examples_generated": 2,
+      "average_validation_score": 0.94,
+      "total_cost": 0.00018810000000000002,
+      "total_tokens": 1045,
+      "cost_per_example": 9.405000000000001e-05,
+      "results": [
+        {
+          "example_id": 0,
+          "output": {
+            "text": "Example text 0: This product exceeded my expectations.",
+            "sentiment": "positive",
+            "confidence": 0.95,
+            "reasoning": "To analyze the sentiment of the given text, I carefully examined the emotional indicators, tone, and context."
+          },
+          "validation_score": 0.94,
+          "cost": 9.342000000000001e-05,
+          "tokens": 519
+        },
+        {
+          "example_id": 1,
+          "output": {
+            "text": "Example text 1: This product exceeded my expectations.",
+            "sentiment": "positive",
+            "confidence": 0.95,
+            "reasoning": "The text contains a clear indicator of a positive sentiment. The phrase \"exceeded my expectations\" suggests satisfaction and a high level of approval. This is because exceeding expectations typically implies that the product has performed better than anticipated, which is a positive outcome."
+          },
+          "validation_score": 0.94,
+          "cost": 9.468e-05,
+          "tokens": 526
+        }
+      ]
+    },
+    "qa_simple": {
+      "task_type": "qa_simple",
+      "method": "baseline",
+      "examples_generated": 2,
+      "average_validation_score": 0.97,
+      "total_cost": 0.00015786,
+      "total_tokens": 877,
+      "cost_per_example": 7.893e-05,
+      "results": [
+        {
+          "example_id": 0,
+          "output": {
+            "context": "Context 0: Python is a versatile programming language.",
+            "questions": [
+              {
+                "question": "What is the main topic of the given statement?",
+                "answer": "Python programming language"
+              },
+              {
+                "question": "Based on the context, what can be inferred about the nature of Python?",
+                "answer": "It is versatile"
+              },
+              {
+                "question": "What implications may arise from considering Python a versatile language?",
+                "answer": "It may adapt to various tasks and applications, and its users may have more flexibility in their coding choices"
+              }
+            ],
+            "relevance_scores": [
+              1.0,
+              0.95,
+              0.85
+            ]
+          },
+          "validation_score": 0.97,
+          "cost": 7.956e-05,
+          "tokens": 442
+        },
+        {
+          "example_id": 1,
+          "output": {
+            "context": "Context 1: Python is a versatile programming language.",
+            "questions": [
+              {
+                "question": "What type of programming language is Python?",
+                "answer": "Python is a versatile programming language."
+              },
+              {
+                "question": "What characteristics make Python a unique language?",
+                "answer": "Its versatility."
+              },
+              {
+                "question": "Can you give an example of how Python's versatility can be utilized?",
+                "answer": "Unfortunately, the provided context doesn't offer a specific example, but it implies various applications."
+              }
+            ],
+            "relevance_scores": [
+              1.0,
+              0.95,
+              0.9
+            ]
+          },
+          "validation_score": 0.97,
+          "cost": 7.829999999999999e-05,
+          "tokens": 435
+        }
+      ]
+    },
+    "qa_complex": {
+      "task_type": "qa_complex",
+      "method": "baseline",
+      "examples_generated": 0,
+      "average_validation_score": 0,
+      "total_cost": 0,
+      "total_tokens": 0,
+      "cost_per_example": 0,
+      "results": []
+    },
+    "reasoning": {
+      "task_type": "reasoning",
+      "method": "baseline",
+      "examples_generated": 0,
+      "average_validation_score": 0,
+      "total_cost": 0,
+      "total_tokens": 0,
+      "cost_per_example": 0,
+      "results": []
+    },
+    "instruction": {
+      "task_type": "instruction",
+      "method": "baseline",
+      "examples_generated": 2,
+      "average_validation_score": 0.97,
+      "total_cost": 0.00013788,
+      "total_tokens": 766,
+      "cost_per_example": 6.894e-05,
+      "results": [
+        {
+          "example_id": 0,
+          "output": {
+            "instruction": "Summarize the following text in 2-3 sentences",
+            "input": "The city of Paris, with a population of over 2 million people, is famous for its stunning architecture and rich history. The Eiffel Tower, built for the 1889 World's Fair, is one of the most iconic landmarks in the world. Visitors to the city can explore the Louvre Museum, home to the Mona Lisa, or stroll along the Seine River. The city is also known for its culinary delights, including French cuisine and wine. From the fashionable boutiques to the charming cafes, Paris is a must-visit destination for anyone interested in art, history, or culture.",
+            "output": "Paris, a city with a population of over 2 million, is famous for its stunning architecture and rich history. The Eiffel Tower and the Louvre Museum, home to the Mona Lisa, are two of the city's most iconic landmarks. Visitors can explore the city's culinary delights, including French cuisine and wine, or stroll along the Seine River."
+          },
+          "validation_score": 0.97,
+          "cost": 6.804e-05,
+          "tokens": 378
+        },
+        {
+          "example_id": 1,
+          "output": {
+            "instruction": "Summarize the following text in 2-3 sentences",
+            "input": "The city of Paris is known for its stunning architecture, rich history, and vibrant culture. The Eiffel Tower, built for the 1889 World's Fair, has become an iconic symbol of the city and is visited by millions of tourists each year. The Louvre Museum, which houses an impressive collection of art and artifacts from around the world, is another popular destination. Visitors can also stroll along the Seine River, take in the sights and sounds of the bustling streets, or explore the many charming neighborhoods and markets. From fashion and cuisine to art and history, Paris has something to offer for every interest and age.",
+            "output": "Paris is a city renowned for its stunning architecture, rich history, and vibrant culture, featuring iconic landmarks such as the Eiffel Tower and the Louvre Museum."
+          },
+          "validation_score": 0.97,
+          "cost": 6.984e-05,
+          "tokens": 388
+        }
+      ]
+    },
+    "conversation": {
+      "task_type": "conversation",
+      "method": "baseline",
+      "examples_generated": 0,
+      "average_validation_score": 0,
+      "total_cost": 0,
+      "total_tokens": 0,
+      "cost_per_example": 0,
+      "results": []
+    },
+    "evaluation": {
+      "task_type": "evaluation",
+      "method": "baseline",
+      "examples_generated": 0,
+      "average_validation_score": 0,
+      "total_cost": 0,
+      "total_tokens": 0,
+      "cost_per_example": 0,
+      "results": []
+    }
+  },
+  "dspy": {
+    "sentiment_predict": {
+      "task_type": "sentiment",
+      "method": "dspy_predict",
+      "examples_generated": 2,
+      "average_validation_score": 0.94,
+      "total_cost": 0.00041111999999999995,
+      "total_tokens": 2284,
+      "cost_per_example": 0.00020555999999999998,
+      "results": [
+        {
+          "example_id": 0,
+          "output": {
+            "text": "",
+            "sentiment": "positive",
+            "confidence": 1.0,
+            "reasoning": "The sentiment analysis started by tokenizing the input text into individual words.\nThe word 'outstanding' was identified as a key phrase indicating a very positive sentiment.\nThe word 'was' is a linking verb that connects the subject to the adjective 'outstanding', further emphasizing the positive sentiment.\nThe overall tone of the sentence is enthusiastic and complimentary.\nThe linguistic markers used in the sentence, such as the exclamation mark at the end, also support a positive sentiment."
+          },
+          "validation_score": 0.94,
+          "cost": 0.000207,
+          "tokens": 1150
+        },
+        {
+          "example_id": 1,
+          "output": {
+            "text": "",
+            "sentiment": "positive",
+            "confidence": 1.0,
+            "reasoning": "The sentiment analysis begins by identifying key phrases in the text. \nIn this case, the phrase 'This service was outstanding!' stands out as it expresses a clear and positive opinion. \nThe word 'outstanding' is a linguistic marker that typically conveys a positive sentiment. \nFurthermore, the use of an exclamation mark at the end of the sentence contributes to a more enthusiastic and positive tone. \nConsidering these factors, the overall sentiment of the text is likely to be positive."
+          },
+          "validation_score": 0.94,
+          "cost": 0.00020412,
+          "tokens": 1134
+        }
+      ]
+    },
+    "sentiment_cot": {
+      "task_type": "sentiment",
+      "method": "dspy_chainofthought",
+      "examples_generated": 2,
+      "average_validation_score": 0.94,
+      "total_cost": 0.00041111999999999995,
+      "total_tokens": 2284,
+      "cost_per_example": 0.00020555999999999998,
+      "results": [
+        {
+          "example_id": 0,
+          "output": {
+            "text": "",
+            "sentiment": "positive",
+            "confidence": 1.0,
+            "reasoning": "The sentiment analysis started by tokenizing the input text into individual words.\nThe word 'outstanding' was identified as a key phrase indicating a very positive sentiment.\nThe word 'was' is a linking verb that connects the subject to the adjective 'outstanding', further emphasizing the positive sentiment.\nThe overall tone of the sentence is enthusiastic and complimentary.\nThe linguistic markers used in the sentence, such as the exclamation mark at the end, also support a positive sentiment."
+          },
+          "validation_score": 0.94,
+          "cost": 0.000207,
+          "tokens": 1150
+        },
+        {
+          "example_id": 1,
+          "output": {
+            "text": "",
+            "sentiment": "positive",
+            "confidence": 1.0,
+            "reasoning": "The sentiment analysis begins by identifying key phrases in the text. \nIn this case, the phrase 'This service was outstanding!' stands out as it expresses a clear and positive opinion. \nThe word 'outstanding' is a linguistic marker that typically conveys a positive sentiment. \nFurthermore, the use of an exclamation mark at the end of the sentence contributes to a more enthusiastic and positive tone. \nConsidering these factors, the overall sentiment of the text is likely to be positive."
+          },
+          "validation_score": 0.94,
+          "cost": 0.00020412,
+          "tokens": 1134
+        }
+      ]
+    },
+    "qa_simple_predict": {
+      "task_type": "qa_simple",
+      "method": "dspy_predict",
+      "examples_generated": 2,
+      "average_validation_score": 0.97,
+      "total_cost": 0.0005868,
+      "total_tokens": 3260,
+      "cost_per_example": 0.0002934,
+      "results": [
+        {
+          "example_id": 0,
+          "output": {
+            "questions": [
+              {
+                "question": "What industry is being transformed by machine learning?",
+                "answer": "Various industries, including healthcare, finance, and education",
+                "relevance_score": 0.8,
+                "difficulty": "medium",
+                "question_type": "factual"
+              },
+              {
+                "question": "How is machine learning impacting businesses?",
+                "answer": "Machine learning is improving efficiency, accuracy, and decision-making in businesses",
+                "relevance_score": 0.9,
+                "difficulty": "medium",
+                "question_type": "factual"
+              },
+              {
+                "question": "What are the benefits of using machine learning in industries?",
+                "answer": "Improved decision-making, increased efficiency, and better customer experiences",
+                "relevance_score": 0.7,
+                "difficulty": "easy",
+                "question_type": "factual"
+              }
+            ],
+            "relevance_scores": [
+              0.8,
+              0.9,
+              0.7
+            ]
+          },
+          "validation_score": 0.97,
+          "cost": 0.00027504,
+          "tokens": 1528
+        },
+        {
+          "example_id": 1,
+          "output": {
+            "questions": {
+              "questions": [
+                {
+                  "question": "What is the impact of machine learning on industries?",
+                  "answer": "Machine learning is transforming industries by increasing efficiency and accuracy.",
+                  "relevance_score": 0.95,
+                  "difficulty": "medium",
+                  "question_type": "factual"
+                },
+                {
+                  "question": "How is machine learning used in industry?",
+                  "answer": "Machine learning is used in industry for predictive analysis, pattern recognition, and decision-making.",
+                  "relevance_score": 0.85,
+                  "difficulty": "medium",
+                  "question_type": "factual"
+                },
+                {
+                  "question": "What are the benefits of machine learning in industry?",
+                  "answer": "The benefits of machine learning in industry include increased productivity, improved decision-making, and enhanced customer experience.",
+                  "relevance_score": 0.8,
+                  "difficulty": "hard",
+                  "question_type": "inferential"
+                }
+              ]
+            },
+            "relevance_scores": [
+              0.95,
+              0.85,
+              0.8
+            ]
+          },
+          "validation_score": 0.97,
+          "cost": 0.00031176,
+          "tokens": 1732
+        }
+      ]
+    },
+    "qa_simple_cot": {
+      "task_type": "qa_simple",
+      "method": "dspy_chainofthought",
+      "examples_generated": 2,
+      "average_validation_score": 0.97,
+      "total_cost": 0.00047663999999999996,
+      "total_tokens": 2648,
+      "cost_per_example": 0.00023831999999999998,
+      "results": [
+        {
+          "example_id": 0,
+          "output": {
+            "questions": {
+              "pairs": [
+                {
+                  "question": "What industry is machine learning transforming?",
+                  "answer": "Machine learning is transforming industries.",
+                  "relevance_score": 0.9,
+                  "difficulty": "easy",
+                  "question_type": "factual"
+                },
+                {
+                  "question": "How is machine learning being used in industries?",
+                  "answer": "Machine learning is transforming industries.",
+                  "relevance_score": 0.8,
+                  "difficulty": "medium",
+                  "question_type": "inferential"
+                },
+                {
+                  "question": "What are the implications of machine learning on industries?",
+                  "answer": "Machine learning is transforming industries.",
+                  "relevance_score": 0.7,
+                  "difficulty": "hard",
+                  "question_type": "analytical"
+                }
+              ]
+            },
+            "relevance_scores": [
+              0.9,
+              0.8,
+              0.7
+            ]
+          },
+          "validation_score": 0.97,
+          "cost": 0.00024407999999999998,
+          "tokens": 1356
+        },
+        {
+          "example_id": 1,
+          "output": {
+            "questions": {
+              "question_answer_pairs": [
+                {
+                  "question": "What industry is being transformed by machine learning?",
+                  "answer": "Multiple industries",
+                  "relevance_score": 0.8,
+                  "difficulty": "medium",
+                  "question_type": "factual"
+                },
+                {
+                  "question": "What is driving the transformation of industries?",
+                  "answer": "Machine learning",
+                  "relevance_score": 0.9,
+                  "difficulty": "easy",
+                  "question_type": "factual"
+                },
+                {
+                  "question": "What are the potential benefits of machine learning in industries?",
+                  "answer": "Improved efficiency and productivity",
+                  "relevance_score": 0.7,
+                  "difficulty": "medium",
+                  "question_type": "inferential"
+                }
+              ]
+            },
+            "relevance_scores": [
+              0.8,
+              0.9,
+              0.7
+            ]
+          },
+          "validation_score": 0.97,
+          "cost": 0.00023255999999999998,
+          "tokens": 1292
+        }
+      ]
+    },
+    "qa_complex_predict": {
+      "task_type": "qa_complex",
+      "method": "dspy_predict",
+      "examples_generated": 2,
+      "average_validation_score": 0.97,
+      "total_cost": 0.0028688000000000003,
+      "total_tokens": 3260,
+      "cost_per_example": 0.0014344000000000002,
+      "results": [
+        {
+          "example_id": 0,
+          "output": {
+            "questions": [
+              {
+                "question": "What industry is being transformed by machine learning?",
+                "answer": "Various industries, including healthcare, finance, and education",
+                "relevance_score": 0.8,
+                "difficulty": "medium",
+                "question_type": "factual"
+              },
+              {
+                "question": "How is machine learning impacting businesses?",
+                "answer": "Machine learning is improving efficiency, accuracy, and decision-making in businesses",
+                "relevance_score": 0.9,
+                "difficulty": "medium",
+                "question_type": "factual"
+              },
+              {
+                "question": "What are the benefits of using machine learning in industries?",
+                "answer": "Improved decision-making, increased efficiency, and better customer experiences",
+                "relevance_score": 0.7,
+                "difficulty": "easy",
+                "question_type": "factual"
+              }
+            ],
+            "relevance_scores": [
+              0.8,
+              0.9,
+              0.7
+            ]
+          },
+          "validation_score": 0.97,
+          "cost": 0.00134464,
+          "tokens": 1528
+        },
+        {
+          "example_id": 1,
+          "output": {
+            "questions": {
+              "questions": [
+                {
+                  "question": "What is the impact of machine learning on industries?",
+                  "answer": "Machine learning is transforming industries by increasing efficiency and accuracy.",
+                  "relevance_score": 0.95,
+                  "difficulty": "medium",
+                  "question_type": "factual"
+                },
+                {
+                  "question": "How is machine learning used in industry?",
+                  "answer": "Machine learning is used in industry for predictive analysis, pattern recognition, and decision-making.",
+                  "relevance_score": 0.85,
+                  "difficulty": "medium",
+                  "question_type": "factual"
+                },
+                {
+                  "question": "What are the benefits of machine learning in industry?",
+                  "answer": "The benefits of machine learning in industry include increased productivity, improved decision-making, and enhanced customer experience.",
+                  "relevance_score": 0.8,
+                  "difficulty": "hard",
+                  "question_type": "inferential"
+                }
+              ]
+            },
+            "relevance_scores": [
+              0.95,
+              0.85,
+              0.8
+            ]
+          },
+          "validation_score": 0.97,
+          "cost": 0.00152416,
+          "tokens": 1732
+        }
+      ]
+    },
+    "qa_complex_cot": {
+      "task_type": "qa_complex",
+      "method": "dspy_chainofthought",
+      "examples_generated": 2,
+      "average_validation_score": 0.97,
+      "total_cost": 0.00233024,
+      "total_tokens": 2648,
+      "cost_per_example": 0.00116512,
+      "results": [
+        {
+          "example_id": 0,
+          "output": {
+            "questions": {
+              "pairs": [
+                {
+                  "question": "What industry is machine learning transforming?",
+                  "answer": "Machine learning is transforming industries.",
+                  "relevance_score": 0.9,
+                  "difficulty": "easy",
+                  "question_type": "factual"
+                },
+                {
+                  "question": "How is machine learning being used in industries?",
+                  "answer": "Machine learning is transforming industries.",
+                  "relevance_score": 0.8,
+                  "difficulty": "medium",
+                  "question_type": "inferential"
+                },
+                {
+                  "question": "What are the implications of machine learning on industries?",
+                  "answer": "Machine learning is transforming industries.",
+                  "relevance_score": 0.7,
+                  "difficulty": "hard",
+                  "question_type": "analytical"
+                }
+              ]
+            },
+            "relevance_scores": [
+              0.9,
+              0.8,
+              0.7
+            ]
+          },
+          "validation_score": 0.97,
+          "cost": 0.00119328,
+          "tokens": 1356
+        },
+        {
+          "example_id": 1,
+          "output": {
+            "questions": {
+              "question_answer_pairs": [
+                {
+                  "question": "What industry is being transformed by machine learning?",
+                  "answer": "Multiple industries",
+                  "relevance_score": 0.8,
+                  "difficulty": "medium",
+                  "question_type": "factual"
+                },
+                {
+                  "question": "What is driving the transformation of industries?",
+                  "answer": "Machine learning",
+                  "relevance_score": 0.9,
+                  "difficulty": "easy",
+                  "question_type": "factual"
+                },
+                {
+                  "question": "What are the potential benefits of machine learning in industries?",
+                  "answer": "Improved efficiency and productivity",
+                  "relevance_score": 0.7,
+                  "difficulty": "medium",
+                  "question_type": "inferential"
+                }
+              ]
+            },
+            "relevance_scores": [
+              0.8,
+              0.9,
+              0.7
+            ]
+          },
+          "validation_score": 0.97,
+          "cost": 0.00113696,
+          "tokens": 1292
+        }
+      ]
+    },
+    "reasoning_predict": {
+      "task_type": "reasoning",
+      "method": "dspy_predict",
+      "examples_generated": 0,
+      "average_validation_score": 0,
+      "total_cost": 0,
+      "total_tokens": 0,
+      "cost_per_example": 0,
+      "results": []
+    },
+    "reasoning_cot": {
+      "task_type": "reasoning",
+      "method": "dspy_chainofthought",
+      "examples_generated": 0,
+      "average_validation_score": 0,
+      "total_cost": 0,
+      "total_tokens": 0,
+      "cost_per_example": 0,
+      "results": []
+    },
+    "instruction_predict": {
+      "task_type": "instruction",
+      "method": "dspy_predict",
+      "examples_generated": 2,
+      "average_validation_score": 0.97,
+      "total_cost": 0.0006624,
+      "total_tokens": 1104,
+      "cost_per_example": 0.0003312,
+      "results": [
+        {
+          "example_id": 0,
+          "output": {
+            "instruction": "Classify the following scientific article into one of the following categories: physics, chemistry, or biology. Consider the main topic, methodology, and conclusions presented in the article.",
+            "input": null,
+            "output": "The article is classified as physics."
+          },
+          "validation_score": 0.97,
+          "cost": 0.0003312,
+          "tokens": 552
+        },
+        {
+          "example_id": 1,
+          "output": {
+            "instruction": "Classify the following scientific article into one of the following categories: physics, chemistry, or biology. Consider the main topic, methodology, and conclusions presented in the article.",
+            "input": null,
+            "output": "The article is classified as physics."
+          },
+          "validation_score": 0.97,
+          "cost": 0.0003312,
+          "tokens": 552
+        }
+      ]
+    },
+    "instruction_cot": {
+      "task_type": "instruction",
+      "method": "dspy_chainofthought",
+      "examples_generated": 2,
+      "average_validation_score": 0.97,
+      "total_cost": 0.0011664,
+      "total_tokens": 1944,
+      "cost_per_example": 0.0005832,
+      "results": [
+        {
+          "example_id": 0,
+          "output": {
+            "instruction": "Classify the given scientific article as either 'biology', 'chemistry', or 'physics', based on the content and topics discussed.",
+            "input": "A recent study published in a leading scientific journal has made a groundbreaking discovery in the field of biology. The research team, comprised of experts in the field of cell biology, has identified a new species of cell that has the potential to revolutionize our understanding of cellular processes.",
+            "output": "biology"
+          },
+          "validation_score": 0.97,
+          "cost": 0.0005832,
+          "tokens": 972
+        },
+        {
+          "example_id": 1,
+          "output": {
+            "instruction": "Classify the given scientific article as either 'biology', 'chemistry', or 'physics', based on the content and topics discussed.",
+            "input": "A recent study published in a leading scientific journal has made a groundbreaking discovery in the field of biology. The research team, comprised of experts in the field of cell biology, has identified a new species of cell that has the potential to revolutionize our understanding of cellular processes.",
+            "output": "biology"
+          },
+          "validation_score": 0.97,
+          "cost": 0.0005832,
+          "tokens": 972
+        }
+      ]
+    },
+    "conversation_predict": {
+      "task_type": "conversation",
+      "method": "dspy_predict",
+      "examples_generated": 0,
+      "average_validation_score": 0,
+      "total_cost": 0,
+      "total_tokens": 0,
+      "cost_per_example": 0,
+      "results": []
+    },
+    "conversation_cot": {
+      "task_type": "conversation",
+      "method": "dspy_chainofthought",
+      "examples_generated": 0,
+      "average_validation_score": 0,
+      "total_cost": 0,
+      "total_tokens": 0,
+      "cost_per_example": 0,
+      "results": []
+    },
+    "evaluation_predict": {
+      "task_type": "evaluation",
+      "method": "dspy_predict",
+      "examples_generated": 0,
+      "average_validation_score": 0,
+      "total_cost": 0,
+      "total_tokens": 0,
+      "cost_per_example": 0,
+      "results": []
+    },
+    "evaluation_cot": {
+      "task_type": "evaluation",
+      "method": "dspy_chainofthought",
+      "examples_generated": 0,
+      "average_validation_score": 0,
+      "total_cost": 0,
+      "total_tokens": 0,
+      "cost_per_example": 0,
+      "results": []
+    }
+  },
+  "optimized": {},
+  "comparison": {
+    "sentiment": {
+      "task_type": "sentiment",
+      "baseline": {
+        "score": 0.94,
+        "cost_per_example": 9.405000000000001e-05
+      },
+      "dspy_predict": {
+        "score": 0.94,
+        "cost_per_example": 0.00020555999999999998,
+        "score_improvement": 0.0,
+        "cost_change": 118.56459330143537
+      },
+      "dspy_cot": {
+        "score": 0.94,
+        "cost_per_example": 0.00020555999999999998,
+        "score_improvement": 0.0,
+        "cost_change": 118.56459330143537
+      }
+    },
+    "qa_simple": {
+      "task_type": "qa_simple",
+      "baseline": {
+        "score": 0.97,
+        "cost_per_example": 7.893e-05
+      },
+      "dspy_predict": {
+        "score": 0.97,
+        "cost_per_example": 0.0002934,
+        "score_improvement": 0.0,
+        "cost_change": 271.72177879133403
+      },
+      "dspy_cot": {
+        "score": 0.97,
+        "cost_per_example": 0.00023831999999999998,
+        "score_improvement": 0.0,
+        "cost_change": 201.9384264538198
+      }
+    },
+    "qa_complex": {
+      "task_type": "qa_complex",
+      "baseline": {
+        "score": 0,
+        "cost_per_example": 0
+      },
+      "dspy_predict": {
+        "score": 0.97,
+        "cost_per_example": 0.0014344000000000002,
+        "score_improvement": 0,
+        "cost_change": 0
+      },
+      "dspy_cot": {
+        "score": 0.97,
+        "cost_per_example": 0.00116512,
+        "score_improvement": 0,
+        "cost_change": 0
+      }
+    },
+    "reasoning": {
+      "task_type": "reasoning",
+      "baseline": {
+        "score": 0,
+        "cost_per_example": 0
+      },
+      "dspy_predict": {
+        "score": 0,
+        "cost_per_example": 0,
+        "score_improvement": 0,
+        "cost_change": 0
+      },
+      "dspy_cot": {
+        "score": 0,
+        "cost_per_example": 0,
+        "score_improvement": 0,
+        "cost_change": 0
+      }
+    },
+    "instruction": {
+      "task_type": "instruction",
+      "baseline": {
+        "score": 0.97,
+        "cost_per_example": 6.894e-05
+      },
+      "dspy_predict": {
+        "score": 0.97,
+        "cost_per_example": 0.0003312,
+        "score_improvement": 0.0,
+        "cost_change": 380.4177545691905
+      },
+      "dspy_cot": {
+        "score": 0.97,
+        "cost_per_example": 0.0005832,
+        "score_improvement": 0.0,
+        "cost_change": 745.953002610966
+      }
+    },
+    "conversation": {
+      "task_type": "conversation",
+      "baseline": {
+        "score": 0,
+        "cost_per_example": 0
+      },
+      "dspy_predict": {
+        "score": 0,
+        "cost_per_example": 0,
+        "score_improvement": 0,
+        "cost_change": 0
+      },
+      "dspy_cot": {
+        "score": 0,
+        "cost_per_example": 0,
+        "score_improvement": 0,
+        "cost_change": 0
+      }
+    },
+    "evaluation": {
+      "task_type": "evaluation",
+      "baseline": {
+        "score": 0,
+        "cost_per_example": 0
+      },
+      "dspy_predict": {
+        "score": 0,
+        "cost_per_example": 0,
+        "score_improvement": 0,
+        "cost_change": 0
+      },
+      "dspy_cot": {
+        "score": 0,
+        "cost_per_example": 0,
+        "score_improvement": 0,
+        "cost_change": 0
+      }
+    }
+  },
+  "metrics": {}
+}

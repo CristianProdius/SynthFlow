@@ -1,0 +1,28 @@
+{
+  "dataset_id": "test_dataset",
+  "version": "20250915_124318",
+  "created_at": "2025-09-15T12:43:18.696530",
+  "description": "Test dataset for validation",
+  "total_records": 13,
+  "task_distribution": {
+    "sentiment": 5,
+    "qa_simple": 3,
+    "instruction": 5
+  },
+  "approach_distribution": {
+    "baseline": 8,
+    "dspy": 5
+  },
+  "average_validation_score": 0.9200000000000002,
+  "total_cost_usd": 0.0015,
+  "total_tokens": 700,
+  "models_used": [
+    "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo"
+  ],
+  "checksum": "f0127bbd8b1af67ffc4ecaf48311d76edeb61c81c22af03e51b0c777cc4f12cd",
+  "parent_version": null,
+  "tags": [
+    "test",
+    "validation"
+  ]
+}

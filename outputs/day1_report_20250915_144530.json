@@ -1,0 +1,75 @@
+{
+  "baseline": {
+    "qa_simple": {
+      "task_type": "qa_simple",
+      "method": "baseline",
+      "examples_generated": 2,
+      "average_validation_score": 0.97,
+      "total_cost": 0.00015642,
+      "total_tokens": 869,
+      "cost_per_example": 7.821e-05,
+      "results": [
+        {
+          "example_id": 0,
+          "output": {
+            "context": "Context 0: Python is a versatile programming language.",
+            "questions": [
+              {
+                "question": "What is the name of the programming language mentioned in the context?",
+                "answer": "Python"
+              },
+              {
+                "question": "According to the context, what makes Python a suitable choice for programming?",
+                "answer": "Its versatility"
+              },
+              {
+                "question": "What can be inferred about the characteristics of Python from the given context?",
+                "answer": "It is a programming language with various capabilities and uses."
+              }
+            ],
+            "relevance_scores": [
+              1.0,
+              0.95,
+              0.9
+            ]
+          },
+          "validation_score": 0.97,
+          "cost": 7.811999999999999e-05,
+          "tokens": 434
+        },
+        {
+          "example_id": 1,
+          "output": {
+            "context": "Context 1: Python is a versatile programming language.",
+            "questions": [
+              {
+                "question": "What is the main subject of the given statement?",
+                "answer": "Python is a programming language."
+              },
+              {
+                "question": "What characteristic of Python is mentioned in the given statement?",
+                "answer": "Versatility"
+              },
+              {
+                "question": "What does the term 'versatile' imply about the capabilities of Python?",
+                "answer": "It suggests that Python has a wide range of applications or uses."
+              }
+            ],
+            "relevance_scores": [
+              0.95,
+              0.9,
+              0.85
+            ]
+          },
+          "validation_score": 0.97,
+          "cost": 7.829999999999999e-05,
+          "tokens": 435
+        }
+      ]
+    }
+  },
+  "dspy": {},
+  "optimized": {},
+  "comparison": {},
+  "metrics": {}
+}
